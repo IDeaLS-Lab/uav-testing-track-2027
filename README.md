@@ -75,17 +75,15 @@ The scorer is in `scoring/`. The per-flight records are released with the result
 
 ## Scoreboard
 
-Submissions are ranked together with four sample tools, each evaluated three times at the full budget; the two examples in `examples/` are the starting points to copy:
+Submissions are ranked together with one sample tool, the learned proposer, evaluated three times at the full budget. The other three sample tools (random sampler, geometry rule and neural network) scored between 0.300 and 0.306 and are no longer listed. The two examples in `examples/` are the starting points to copy:
 
 | place | tool | submitted by | mech_rate | three evaluations | crash | validity |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | krichi-boundary-v5 | KRICHI | 0.639 | 0.667, 0.583, 0.667 | 0.794 | 0.983 |
 | 1 | uavgen-b2 | Lexxxxx | 0.639 | 0.583, 0.708, 0.625 | 0.860 | 0.950 |
-| 3 | learned proposer | sample tool | 0.354 | 0.373, 0.340, 0.349 | 0.600 | 1.000 |
-| 4 | random sampler | sample tool | 0.306 | 0.292, 0.375, 0.250 | 0.250 | 1.000 |
-| 5 | geometry rule | sample tool | 0.304 | 0.354, 0.276, 0.281 | 0.500 | 1.000 |
-| 6 | neural network | sample tool | 0.300 | 0.323, 0.346, 0.233 | 0.499 | 0.933 |
-| 7 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.278 | 0.292, 0.250, 0.292 | 0.674 | 0.917 |
+| 3 | alejandro-merino-v1 | Alejandro Merino | 0.472 | 0.542, 0.542, 0.333 | 0.690 | 0.967 |
+| 4 | learned proposer | sample tool | 0.354 | 0.373, 0.340, 0.349 | 0.600 | 1.000 |
+| 5 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.278 | 0.292, 0.250, 0.292 | 0.674 | 0.917 |
 
 The flight records of every evaluated submission are published at [huggingface.co/datasets/merabro/uav-testing-track-2027-evaluations](https://huggingface.co/datasets/merabro/uav-testing-track-2027-evaluations).
 
