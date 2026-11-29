@@ -80,11 +80,12 @@ Submissions are ranked together with four sample tools, each evaluated three tim
 | place | tool | submitted by | mech_rate | three evaluations | crash | validity |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | krichi-boundary-v5 | KRICHI | 0.639 | 0.667, 0.583, 0.667 | 0.794 | 0.983 |
-| 2 | learned proposer | sample tool | 0.354 | 0.373, 0.340, 0.349 | 0.600 | 1.000 |
-| 3 | random sampler | sample tool | 0.306 | 0.292, 0.375, 0.250 | 0.250 | 1.000 |
-| 4 | geometry rule | sample tool | 0.304 | 0.354, 0.276, 0.281 | 0.500 | 1.000 |
-| 5 | neural network | sample tool | 0.300 | 0.323, 0.346, 0.233 | 0.499 | 0.933 |
-| 6 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.278 | 0.292, 0.250, 0.292 | 0.674 | 0.917 |
+| 1 | uavgen-b2 | Lexxxxx | 0.639 | 0.583, 0.708, 0.625 | 0.860 | 0.950 |
+| 3 | learned proposer | sample tool | 0.354 | 0.373, 0.340, 0.349 | 0.600 | 1.000 |
+| 4 | random sampler | sample tool | 0.306 | 0.292, 0.375, 0.250 | 0.250 | 1.000 |
+| 5 | geometry rule | sample tool | 0.304 | 0.354, 0.276, 0.281 | 0.500 | 1.000 |
+| 6 | neural network | sample tool | 0.300 | 0.323, 0.346, 0.233 | 0.499 | 0.933 |
+| 7 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.278 | 0.292, 0.250, 0.292 | 0.674 | 0.917 |
 
 The flight records of every evaluated submission are published at [huggingface.co/datasets/merabro/uav-testing-track-2027-evaluations](https://huggingface.co/datasets/merabro/uav-testing-track-2027-evaluations).
 
