@@ -22,7 +22,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 2,
+   "place": 3,
    "submitted_by": "Sample tool"
   },
   {
@@ -44,7 +44,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 3,
+   "place": 4,
    "submitted_by": "Sample tool"
   },
   {
@@ -66,7 +66,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 4,
+   "place": 5,
    "submitted_by": "Sample tool"
   },
   {
@@ -88,7 +88,7 @@
     "validity": 0.933
    },
    "flights": 56,
-   "place": 5,
+   "place": 6,
    "submitted_by": "Sample tool"
   }
  ],
@@ -117,6 +117,29 @@
    "place": 1
   },
   {
+   "name": "lexho",
+   "label": "uavgen-b2",
+   "strategy": "Private submission",
+   "team": "Lexxxxx",
+   "submitted_by": "Lexxxxx",
+   "runs": [
+    0.5833,
+    0.7083,
+    0.625
+   ],
+   "metrics": {
+    "mech_rate": 0.639,
+    "mechanism": 0.833,
+    "severity": 0.665,
+    "crash": 0.86,
+    "output_div": 0.317,
+    "input_div": 0.573,
+    "validity": 0.95
+   },
+   "flights": 57,
+   "place": 1
+  },
+  {
    "name": "kavi",
    "label": "mechanism-portfolio-v0",
    "strategy": "Mechanism-targeted portfolio: ten scenarios per lane band, each from a recipe aimed at specific failure mechanisms",
@@ -137,8 +160,8 @@
     "validity": 0.917
    },
    "flights": 55,
-   "place": 6
+   "place": 7
   }
  ],
- "tie_note": "Entries and sample tools are ranked together by failure breadth, highest first."
+ "tie_note": "Entries and sample tools are ranked together by failure breadth, highest first. Entries with equal breadth share a place."
 }
