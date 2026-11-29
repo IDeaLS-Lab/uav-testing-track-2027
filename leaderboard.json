@@ -22,73 +22,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 3,
-   "submitted_by": "Sample tool"
-  },
-  {
-   "name": "random",
-   "label": "Random sampler",
-   "strategy": "Uniform over the legal bounds",
-   "runs": [
-    0.2917,
-    0.375,
-    0.25
-   ],
-   "metrics": {
-    "mech_rate": 0.306,
-    "mechanism": 0.722,
-    "severity": 0.646,
-    "crash": 0.25,
-    "output_div": 0.324,
-    "input_div": 0.59,
-    "validity": 1.0
-   },
-   "flights": 60,
    "place": 4,
-   "submitted_by": "Sample tool"
-  },
-  {
-   "name": "geometric",
-   "label": "Geometry rule",
-   "strategy": "Fixed rule: narrow lanes, poles near the route, low altitude",
-   "runs": [
-    0.3545,
-    0.2763,
-    0.2814
-   ],
-   "metrics": {
-    "mech_rate": 0.304,
-    "mechanism": 0.889,
-    "severity": 0.674,
-    "crash": 0.5,
-    "output_div": 0.297,
-    "input_div": 0.654,
-    "validity": 1.0
-   },
-   "flights": 60,
-   "place": 5,
-   "submitted_by": "Sample tool"
-  },
-  {
-   "name": "dl",
-   "label": "Neural network",
-   "strategy": "Multilayer perceptron trained on the same outcomes",
-   "runs": [
-    0.3226,
-    0.3459,
-    0.2325
-   ],
-   "metrics": {
-    "mech_rate": 0.3,
-    "mechanism": 0.778,
-    "severity": 0.572,
-    "crash": 0.499,
-    "output_div": 0.296,
-    "input_div": 0.442,
-    "validity": 0.933
-   },
-   "flights": 56,
-   "place": 6,
    "submitted_by": "Sample tool"
   }
  ],
@@ -140,6 +74,29 @@
    "place": 1
   },
   {
+   "name": "alejandro",
+   "label": "alejandro-merino-v1",
+   "strategy": "Private submission",
+   "team": "Alejandro Merino",
+   "submitted_by": "Alejandro Merino",
+   "runs": [
+    0.5417,
+    0.5417,
+    0.3333
+   ],
+   "metrics": {
+    "mech_rate": 0.472,
+    "mechanism": 0.778,
+    "severity": 0.561,
+    "crash": 0.69,
+    "output_div": 0.221,
+    "input_div": 0.375,
+    "validity": 0.967
+   },
+   "flights": 58,
+   "place": 3
+  },
+  {
    "name": "kavi",
    "label": "mechanism-portfolio-v0",
    "strategy": "Mechanism-targeted portfolio: ten scenarios per lane band, each from a recipe aimed at specific failure mechanisms",
@@ -160,7 +117,7 @@
     "validity": 0.917
    },
    "flights": 55,
-   "place": 7
+   "place": 5
   }
  ],
  "tie_note": "Entries and sample tools are ranked together by failure breadth, highest first. Entries with equal breadth share a place."
