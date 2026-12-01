@@ -81,9 +81,10 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | krichi-boundary-v5 | KRICHI | 0.639 | 0.667, 0.583, 0.667 | 0.794 | 0.983 |
 | 1 | uavgen-b2 | Lexxxxx | 0.639 | 0.583, 0.708, 0.625 | 0.860 | 0.950 |
-| 3 | alejandro-merino-v1 | Alejandro Merino | 0.472 | 0.542, 0.542, 0.333 | 0.690 | 0.967 |
-| 4 | learned proposer | sample tool | 0.354 | 0.373, 0.340, 0.349 | 0.600 | 1.000 |
-| 5 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.278 | 0.292, 0.250, 0.292 | 0.674 | 0.917 |
+| 3 | youishikawa-v7 | youishikawa | 0.523 | 0.542, 0.534, 0.493 | 0.933 | 1.000 |
+| 4 | alejandro-merino-v1 | Alejandro Merino | 0.472 | 0.542, 0.542, 0.333 | 0.690 | 0.967 |
+| 5 | learned proposer | sample tool | 0.354 | 0.373, 0.340, 0.349 | 0.600 | 1.000 |
+| 6 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.278 | 0.292, 0.250, 0.292 | 0.674 | 0.917 |
 
 The flight records of every evaluated submission are published at [huggingface.co/datasets/merabro/uav-testing-track-2027-evaluations](https://huggingface.co/datasets/merabro/uav-testing-track-2027-evaluations).
 
