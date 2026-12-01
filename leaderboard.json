@@ -74,6 +74,29 @@
    "place": 1
   },
   {
+   "name": "alejandro2",
+   "label": "alejandro-merino-v2",
+   "strategy": "Private submission",
+   "team": "Alejandro Merino",
+   "submitted_by": "Alejandro Merino",
+   "runs": [
+    0.5417,
+    0.5417,
+    0.5
+   ],
+   "metrics": {
+    "mech_rate": 0.528,
+    "mechanism": 0.722,
+    "severity": 0.752,
+    "crash": 0.705,
+    "output_div": 0.281,
+    "input_div": 0.477,
+    "validity": 0.967
+   },
+   "flights": 58,
+   "place": 3
+  },
+  {
    "name": "isamu",
    "label": "youishikawa-v7",
    "strategy": "Private submission",
@@ -94,29 +117,6 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 3
-  },
-  {
-   "name": "alejandro",
-   "label": "alejandro-merino-v1",
-   "strategy": "Private submission",
-   "team": "Alejandro Merino",
-   "submitted_by": "Alejandro Merino",
-   "runs": [
-    0.5417,
-    0.5417,
-    0.3333
-   ],
-   "metrics": {
-    "mech_rate": 0.472,
-    "mechanism": 0.778,
-    "severity": 0.561,
-    "crash": 0.69,
-    "output_div": 0.221,
-    "input_div": 0.375,
-    "validity": 0.967
-   },
-   "flights": 58,
    "place": 4
   },
   {
