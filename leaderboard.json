@@ -22,7 +22,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 4,
+   "place": 5,
    "submitted_by": "Sample tool"
   }
  ],
@@ -74,6 +74,29 @@
    "place": 1
   },
   {
+   "name": "isamu",
+   "label": "youishikawa-v7",
+   "strategy": "Private submission",
+   "team": "youishikawa",
+   "submitted_by": "youishikawa",
+   "runs": [
+    0.5417,
+    0.5344,
+    0.4927
+   ],
+   "metrics": {
+    "mech_rate": 0.523,
+    "mechanism": 0.833,
+    "severity": 0.761,
+    "crash": 0.933,
+    "output_div": 0.272,
+    "input_div": 0.429,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 3
+  },
+  {
    "name": "alejandro",
    "label": "alejandro-merino-v1",
    "strategy": "Private submission",
@@ -94,7 +117,7 @@
     "validity": 0.967
    },
    "flights": 58,
-   "place": 3
+   "place": 4
   },
   {
    "name": "kavi",
@@ -117,7 +140,7 @@
     "validity": 0.917
    },
    "flights": 55,
-   "place": 5
+   "place": 6
   }
  ],
  "tie_note": "Entries and sample tools are ranked together by failure breadth, highest first. Entries with equal breadth share a place."
