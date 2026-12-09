@@ -179,7 +179,7 @@ Each example uses only one lane band and so loses half the rank key.
 | wind | 0.0 to 8.0 m/s |
 | ego_max_vel | 1.2 to 3.5 m/s |
 | alt | 0.5 to 4.0 m |
-| area | 10.0 to 40.0 m |
+| area | 10.0 to 38.0 m |
 | voxel | 0.05 to 0.20 m |
 | pole_radius, pole_height | 0.02 to 0.10 m, 1.0 to 5.0 m |
 

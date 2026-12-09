@@ -31,7 +31,7 @@ SAFE = re.compile(r"[A-Za-z0-9_-]{1,64}\Z")   # \Z, not $: $ matches before a tr
 # coupled. Generators must attest delivery per scene rather than assume it.
 BOUNDS = {
     "density": (0.012, 0.120), "ego_max_vel": (1.2, 3.5), "wind": (0.0, 8.0),
-    "seed": (1, 100000), "area": (10.0, 40.0), "corridor": (2.0, 12.0), "alt": (0.5, 4.0),
+    "seed": (1, 100000), "area": (10.0, 38.0), "corridor": (2.0, 12.0), "alt": (0.5, 4.0),
     "voxel": (0.05, 0.20), "pole_radius": (0.02, 0.10), "pole_height": (1.0, 5.0),
 }
 MIN_WP, MAX_WP = 2, 6
