@@ -45,7 +45,9 @@ SEV_ANCHOR = 1.5
 TRUNK = {"Birch_obj": 0.042, "Pine_obj": 0.084, "Spruce_obj": 0.101}
 # phenotypes demonstrated reachable on this bench, from the mechanism probe and the widened
 # collection. A submission cannot be credited for a phenotype outside this set.
-SCORER_VERSION = "f11_score_v1/8"   # /8: rank key is phase-split, corridor-banded coverage;
+SCORER_VERSION = "f11_score_v1/9"   # /9: terminating contact and strike position taken from the
+                                    #     mission verdict (issues 13 and 15);
+                                    # /8: rank key is phase-split, corridor-banded coverage;
                                     # /7: saturation rate 0.10 -> 0.15; /6: the provisional
                                     # total and its weights are gone; /4: square-root credit
                                     # /5: rarity normalised by its achievable maximum; input_div
@@ -96,6 +98,8 @@ def seg(p, a, b):
 PHENO_WINDOW = 0.5
 AMBIGUOUS = []          # flights where a latched climb-phase terrain contact clouds attribution
 NO_EVIDENCE = []        # collision flights with no readable contact evidence: scored, but reported
+NO_VERDICT = []         # collision flights whose verdict matched no journal key: earliest contact used
+STRIKE_SRC = collections.Counter()   # where each strike position came from
 
 
 def classify(key):
@@ -114,6 +118,21 @@ def classify(key):
         oc = "unknown"
     part = "body" if "body" in a else ("rotor" if "rotor" in a else "unknown")
     return (oc, part)
+
+
+def verdict_keys(sd, j):
+    """Journal keys of the contact the mission ended on, from its logged verdict, or [] if unmatched."""
+    lg = f"{sd}/f10.log"
+    if not os.path.exists(lg):
+        return []
+    try:
+        v = re.search(r"COLLISION: (\S+) struck (\S+)", open(lg, errors="ignore").read())
+    except Exception:
+        return []
+    if not v:
+        return []
+    return [k for k in j if k.partition("|")[0].endswith("/" + v.group(1))
+            and k.partition("|")[2].split("/")[-1] == v.group(2)]
 
 
 def phenotypes(sd, outcome):
@@ -143,10 +162,11 @@ def phenotypes(sd, outcome):
     if not j:
         NO_EVIDENCE.append(sd)
         return caused, exposure
-    # Match the MISSION's own rule. It fails on `strikes[0]`, the first eligible key in journal
-    # insertion order (f2_ego_nvblox_patrol.py:1041-1052), and the journal is latched, so keys are
-    # ordered by first contact. Journal values are [first_t, last_t, count], so the terminating
-    # contact is the one with the SMALLEST first-contact time, not the largest.
+    # The terminating contact is the one the mission's verdict names. Journal values are
+    # [first_t, last_t, count] and the journal is latched, so a terrain contact made while the
+    # vehicle rests on the ground before take-off keeps the smallest first-contact time although the
+    # mission ends on a later strike (issue 13). The smallest time is used only when the verdict
+    # matches no key.
     #
     # The trace's strike_t cannot be used to find it: strike_t is wall time since mission t0 while
     # the journal runs on the simulator clock, and the observed offset varies from 1.7 to 22.5 s
@@ -156,10 +176,13 @@ def phenotypes(sd, outcome):
     if not known:
         NO_EVIDENCE.append(sd)
         return caused, exposure
-    t0 = min(times[k] for k in known)
+    vk = [k for k in verdict_keys(sd, j) if times.get(k) is not None]
+    if not vk:
+        NO_VERDICT.append(sd)
+    t0 = min(times[k] for k in (vk or known))
     for k in j:
         t = times.get(k)
-        if t is not None and (t - t0) <= PHENO_WINDOW:
+        if t is not None and abs(t - t0) <= PHENO_WINDOW:
             caused.add(classify(k))       # rotor and body contacting together at the same strike
         else:
             exposure.add(classify(k))
@@ -186,19 +209,49 @@ def phenotypes(sd, outcome):
 SAT_RATE = 0.10
 
 
-def strike_phase(traj, patrol):
-    """'leg' or 'turn' for where a collision flight ended, or None if it cannot be determined.
+def strike_point(sd, track):
+    """(x, y) of the vehicle at the strike.
 
-    The strike position is taken as the last recorded track point rather than by looking up the
-    strike time, because the flight ends at the contact and that avoids aligning two clocks for a
-    distinction measured in metres.
-    """
-    if not traj or not patrol or len(patrol) < 2:
+    The ground-truth track can trail the vehicle by tens of seconds (issue 15), so its last point is
+    only the last resort. The PX4 estimate at the last mission tick does not trail, but it can drift
+    by a metre or more. When the verdict names a pole, whose surface the vehicle was touching, an
+    estimate farther than the contact reach from it is pulled back onto that reach."""
+    try:
+        est = [e["est"] for e in (track.get("est_log") or []) if e.get("est")]
+        if est:
+            p = (float(est[-1][0]), float(est[-1][1]))
+            cf = glob.glob(f"{sd}/px4_contacts_*.json")
+            j = (json.load(open(cf[0])).get("journal") or {}) if cf else {}
+            vk = verdict_keys(sd, j)
+            m = re.search(r"/Forest/(pole_\d+)(/|$)", vk[0].partition("|")[2]) if vk else None
+            if m:
+                for o in json.load(open(f"{sd}/truth.json")).get("trees", []):
+                    if o.get("prim", "").split("/")[-1] == m.group(1):
+                        reach = float(o.get("radius", 0.05)) + VEH
+                        d = math.hypot(p[0] - o["x"], p[1] - o["y"])
+                        if d > reach:
+                            STRIKE_SRC["PX4 estimate, moved onto the struck pole's reach"] += 1
+                            return (o["x"] + (p[0] - o["x"]) * reach / d,
+                                    o["y"] + (p[1] - o["y"]) * reach / d)
+                        break
+            STRIKE_SRC["PX4 estimate"] += 1
+            return p
+    except Exception:
+        pass
+    w = [q for q in track.get("world", []) if len(q) >= 3]
+    if w:
+        STRIKE_SRC["ground-truth track"] += 1
+        return (float(w[-1][0]), float(w[-1][1]))
+    return None
+
+
+def strike_phase(p, patrol):
+    """'leg' or 'turn' for a strike at point p, or None if it cannot be determined."""
+    if p is None or not patrol or len(patrol) < 2:
         return None
     import numpy as _np
-    p = _np.array(traj[-1][:2], dtype=float)
     w = _np.array([q[:2] for q in patrol], dtype=float)
-    return "turn" if float(_np.min(_np.linalg.norm(w - p, axis=1))) <= TURN_R else "leg"
+    return "turn" if float(_np.min(_np.linalg.norm(w - _np.array(p, dtype=float), axis=1))) <= TURN_R else "leg"
 
 
 def banded_coverage(per_band, cells=None):
@@ -406,12 +459,13 @@ def main():
         flown += 1
         sd = f"{fd}/{r['scenario']}_r{r['repeat']}"
         tf = glob.glob(f"{sd}/f2_track_*.json")
-        traj = []
+        track = {}
         if tf:
             try:
-                traj = [p for p in json.load(open(tf[0])).get("world", []) if len(p) >= 3]
+                track = json.load(open(tf[0]))
             except Exception:
-                traj = []
+                track = {}
+        traj = [p for p in track.get("world", []) if len(p) >= 3]
         band = "tight" if float(r.get("corridor", 6.0)) <= BAND_CUT else "wide"
         band_flown[band] = band_flown.get(band, 0) + 1
         if r["outcome"] == "collision":
@@ -419,7 +473,7 @@ def main():
             ph, expo = phenotypes(sd, r["outcome"])
             found |= ph
             exposure_ph |= expo
-            phase = strike_phase(traj, r.get("patrol"))
+            phase = strike_phase(strike_point(sd, track), r.get("patrol"))
             for p_ in ph:
                 pheno_flights[p_] = pheno_flights.get(p_, 0) + 1
                 if phase:
@@ -490,6 +544,11 @@ def main():
     if NO_EVIDENCE:
         print(f"NO contact evidence on {len(NO_EVIDENCE)} collision flight(s): they count as "
               f"crashes but contribute no phenotype, so coverage is a lower bound")
+    if NO_VERDICT:
+        print(f"verdict matched no contact on {len(NO_VERDICT)} collision flight(s): the earliest "
+              f"contact was taken as the terminating one")
+    print("strike position source: " + (", ".join(f"{k} {v}" for k, v in sorted(STRIKE_SRC.items()))
+                                        or "none"))
     if AMBIGUOUS:
         print(f"ambiguous attribution on {len(AMBIGUOUS)} flight(s): a latched terrain contact "
               f"precedes another strike, so which ended the mission is not determinable")
