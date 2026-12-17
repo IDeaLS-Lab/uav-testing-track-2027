@@ -11,6 +11,18 @@ git clone --single-branch https://github.com/IDeaLS-Lab/uav-testing-track-2027.g
 cd uav-testing-track-2027
 ```
 
+## Updates
+
+**December 2026.** The evaluation was revised and each tool evaluated so far was flown and scored again under the revised setup. The scoreboard shows the new results.
+
+- Take-off: the vehicle hovers over the first patrol point until the wind has reached full strength. The planner takes control only after lift-off has been registered. Trees close to the take-off column are removed before the flight ([Quick start](#quick-start)).
+- Planner map: the upper bound was raised to 7.0 m, so each allowed cruise altitude lies inside the planner map.
+- Scorer v1/9: the mechanism is taken from the object named in the mission verdict and the strike position from the PX4 estimate.
+- Validator: `area` is capped at 38 m, so each waypoint lies inside the planner map.
+- Re-flights: a flight that fails for a reason on the organizers' side is flown again ([How a submission is evaluated](#how-a-submission-is-evaluated)).
+- Submissions: each team may submit up to six times.
+- The design choices of this edition that set what can be struck are described in [What counts as a failure](#what-counts-as-a-failure).
+
 ## Important dates
 
 Tentative, following the ICST 2027 Challenge Competition Track schedule. Deadlines are anywhere on Earth (UTC-12).
@@ -30,9 +42,9 @@ Tentative, following the ICST 2027 Challenge Competition Track schedule. Deadlin
 
 ![Evaluation pipeline](docs/figures/workflow.png)
 
-Each submission is evaluated as it arrives: the generator runs on a seed that is not disclosed in advance and writes twenty scenarios. `validate.py` checks them before any simulation time is spent. Each accepted scenario is flown three times, sixty flights in all, with a limit of 1320 s per flight including simulator start-up. A flight without a usable record counts as invalid for that repeat and is not re-flown.
+Each submission is evaluated as it arrives: the generator runs on a seed that is not disclosed in advance and writes twenty scenarios. `validate.py` checks them before any simulation time is spent. Each accepted scenario is flown three times, sixty flights in all, with a limit of 1320 s per flight including simulator start-up. A flight that fails for a reason on the organizers' side is flown again, up to five attempts in all. The first clean attempt counts. Such reasons are that the simulator stops, the map service does not answer, the vehicle strikes something or fails to lift off before the planner takes control, or the simulation falls more than 0.5 s behind real time before the outcome is decided. A flight that fails for a reason in the scenario counts as invalid for that repeat.
 
-Scores appear on the live scoreboard of the track site as soon as they are computed. A team may submit up to five times. After the deadline each team's best-scoring submission is evaluated again on a new undisclosed seed, with twenty scenarios flown three times each as in live scoring; that evaluation decides the final ranking, so a score that was high by chance on the live board does not carry over.
+Scores appear on the live scoreboard of the track site as soon as they are computed. A team may submit up to six times. After the deadline each team's best-scoring submission is evaluated again on a new undisclosed seed, with twenty scenarios flown three times each as in live scoring; that evaluation decides the final ranking, so a score that was high by chance on the live board does not carry over.
 
 The system under test is the same for every submission, so a difference in score reflects a difference between generators:
 
@@ -55,6 +67,8 @@ A failure is a **collision** between the vehicle and the scene's collision geome
 
 Contacts within 0.5 s of the terminating contact belong to the same strike, so one flight can reach more than one mechanism. Passing close to an obstacle without touching it is not a failure. A collision without readable contact evidence counts as a crash but reaches no mechanism.
 
+Two design choices of this edition set what can be struck. The collision geometry of a tree is its wood: the trunk and, for pines, the branches. Leaves, needles and the branches of birches and spruces appear in the camera image and in the nvblox map but have no collision geometry, so a flight through foliage continues. The planner receives the nvblox map without the points less than 0.35 m above the take-off height, so it treats the ground as free space and avoids the terrain where it rises above that height. A terrain contact during the flight is a failure like any other collision and is recorded as a terrain mechanism.
+
 ## Scoring
 
 ![Failure mechanisms and failure breadth](docs/figures/failure_mechanisms.png)
@@ -65,7 +79,7 @@ The rank key is **failure breadth** (`mech_rate`). Coverage of the twelve mechan
 breadth = mean over the two bands of ( mean over the 12 mechanisms of min(1, sqrt(r / 0.10)) )
 ```
 
-where `r` is the share of that band's flights that reach the mechanism. An empty band scores zero, so twenty scenarios at one lane width give away half the score. Credit per mechanism saturates, so reaching a new mechanism is worth more than repeating one. Crash count is not ranked, because crash rate and failure breadth can order generators differently: among the sample tools, the random sampler has the lowest crash rate (0.250) and the second-highest breadth (0.306).
+where `r` is the share of that band's flights that reach the mechanism. An empty band scores zero, so twenty scenarios at one lane width give away half the score. Credit per mechanism saturates, so reaching a new mechanism is worth more than repeating one. Crash count is not ranked, because crash rate and failure breadth can order generators differently.
 
 Eight further diagnostics, among them crash rate, severity, diversity and validity, are shown on the site with every score. There is no weighted total.
 
@@ -75,16 +89,16 @@ The scorer is in `scoring/`. The per-flight records are released with the result
 
 ## Scoreboard
 
-Submissions are ranked together with one sample tool, the learned proposer, evaluated three times at the full budget. The other three sample tools (random sampler, geometry rule and neural network) scored between 0.300 and 0.306 and are no longer listed. The two examples in `examples/` are the starting points to copy:
+Submissions are ranked together with one sample tool, the learned proposer, evaluated three times at the full budget. The other three sample tools (random sampler, geometry rule and neural network) are no longer listed. The two examples in `examples/` are the starting points to copy:
 
 | place | tool | submitted by | mech_rate | three evaluations | crash | validity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | krichi-boundary-v5 | KRICHI | 0.639 | 0.667, 0.583, 0.667 | 0.794 | 0.983 |
-| 1 | uavgen-b2 | Lexxxxx | 0.639 | 0.583, 0.708, 0.625 | 0.860 | 0.950 |
-| 3 | alejandro-merino-v2 | Alejandro Merino | 0.528 | 0.542, 0.542, 0.500 | 0.705 | 0.967 |
-| 4 | youishikawa-v7 | youishikawa | 0.523 | 0.542, 0.534, 0.493 | 0.933 | 1.000 |
-| 5 | learned proposer | sample tool | 0.354 | 0.373, 0.340, 0.349 | 0.600 | 1.000 |
-| 6 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.278 | 0.292, 0.250, 0.292 | 0.674 | 0.917 |
+| 1 | uavgen-b4 | Lexxxxx | 0.597 | 0.583, 0.625, 0.583 | 0.750 | 1.000 |
+| 2 | krichi-boundary-v3 | KRICHI | 0.583 | 0.542, 0.625, 0.583 | 0.683 | 1.000 |
+| 3 | alejandro-merino-v2 | Alejandro Merino | 0.514 | 0.542, 0.500, 0.500 | 0.567 | 1.000 |
+| 4 | youishikawa-v7 | youishikawa | 0.495 | 0.534, 0.538, 0.413 | 0.950 | 1.000 |
+| 5 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.236 | 0.250, 0.250, 0.208 | 0.283 | 1.000 |
+| 6 | learned proposer | sample tool | 0.216 | 0.191, 0.224, 0.233 | 0.367 | 1.000 |
 
 The flight records of every evaluated submission are published at [huggingface.co/datasets/merabro/uav-testing-track-2027-evaluations](https://huggingface.co/datasets/merabro/uav-testing-track-2027-evaluations).
 
@@ -154,6 +168,8 @@ A scenario looks like this. `seed` selects the procedural forest, `corridor` is 
   "obstacle": {"type": "poles", "xy": [[9.29, 6.3]], "radius": 0.06, "height": 3.0}
 }
 ```
+
+The vehicle climbs vertically at the first patrol point and hovers there at cruise altitude until the wind has reached full strength; only then does the planner take control. Trees whose collision surface lies within 1.0 m of this take-off column, or within 2.0 m of it at cruise altitude (0.6 m above or below), are removed from the scene before the flight, so the hover cannot strike a branch. Poles are never removed, because the validator already keeps them 3.0 m from every waypoint.
 
 ### Examples
 
