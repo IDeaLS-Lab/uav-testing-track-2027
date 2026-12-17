@@ -30,7 +30,6 @@
   {
    "name": "lexho2",
    "label": "uavgen-b4",
-   "strategy": "Private submission",
    "team": "Lexxxxx",
    "submitted_by": "Lexxxxx",
    "runs": [
@@ -53,7 +52,6 @@
   {
    "name": "krichi3",
    "label": "krichi-boundary-v3",
-   "strategy": "Private submission",
    "team": "KRICHI",
    "submitted_by": "KRICHI",
    "runs": [
@@ -76,7 +74,6 @@
   {
    "name": "alejandro2",
    "label": "alejandro-merino-v2",
-   "strategy": "Private submission",
    "team": "Alejandro Merino",
    "submitted_by": "Alejandro Merino",
    "runs": [
@@ -99,7 +96,6 @@
   {
    "name": "isamu",
    "label": "youishikawa-v7",
-   "strategy": "Private submission",
    "team": "youishikawa",
    "submitted_by": "youishikawa",
    "runs": [
@@ -122,7 +118,6 @@
   {
    "name": "kavi",
    "label": "mechanism-portfolio-v0",
-   "strategy": "Mechanism-targeted portfolio: ten scenarios per lane band, each from a recipe aimed at specific failure mechanisms",
    "team": "Kavinda Rathnayaka",
    "submitted_by": "Kavinda Rathnayaka",
    "runs": [
