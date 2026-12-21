@@ -20,7 +20,7 @@ cd uav-testing-track-2027
 - Scorer v1/9: the mechanism is taken from the object named in the mission verdict and the strike position from the PX4 estimate.
 - Validator: `area` is capped at 38 m, so each waypoint lies inside the planner map.
 - Re-flights: a flight that fails for a reason on the organizers' side is flown again ([How a submission is evaluated](#how-a-submission-is-evaluated)).
-- Submissions: each team may submit up to six times.
+- Submissions: each team may submit up to five times.
 - The design choices of this edition that set what can be struck are described in [What counts as a failure](#what-counts-as-a-failure).
 
 ## Important dates
@@ -44,7 +44,7 @@ Tentative, following the ICST 2027 Challenge Competition Track schedule. Deadlin
 
 Each submission is evaluated as it arrives: the generator runs on a seed that is not disclosed in advance and writes twenty scenarios. `validate.py` checks them before any simulation time is spent. Each accepted scenario is flown three times, sixty flights in all, with a limit of 1320 s per flight including simulator start-up. A flight that fails for a reason on the organizers' side is flown again, up to five attempts in all. The first clean attempt counts. Such reasons are that the simulator stops, the map service does not answer, the vehicle strikes something or fails to lift off before the planner takes control, or the simulation falls more than 0.5 s behind real time before the outcome is decided. A flight that fails for a reason in the scenario counts as invalid for that repeat.
 
-Scores appear on the live scoreboard of the track site as soon as they are computed. A team may submit up to six times. After the deadline each team's best-scoring submission is evaluated again on a new undisclosed seed, with twenty scenarios flown three times each as in live scoring; that evaluation decides the final ranking, so a score that was high by chance on the live board does not carry over.
+Scores appear on the live scoreboard of the track site as soon as they are computed. A team may submit up to five times. After the deadline each team's best-scoring submission is evaluated again on a new undisclosed seed, with twenty scenarios flown three times each as in live scoring; that evaluation decides the final ranking, so a score that was high by chance on the live board does not carry over.
 
 The system under test is the same for every submission, so a difference in score reflects a difference between generators:
 
