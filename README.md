@@ -15,6 +15,7 @@ cd uav-testing-track-2027
 
 **December 2026.** The evaluation was revised and each tool evaluated so far was flown and scored again under the revised setup. The scoreboard shows the new results.
 
+- Deadline: the submission deadline is extended by one week to 22 January 2027 ([Important dates](#important-dates)).
 - Take-off: the vehicle hovers over the first patrol point until the wind has reached full strength. The planner takes control only after lift-off has been registered. Trees close to the take-off column are removed before the flight ([Quick start](#quick-start)).
 - Planner map: the upper bound was raised to 7.0 m, so each allowed cruise altitude lies inside the planner map.
 - Scorer v1/9: the mechanism is taken from the object named in the mission verdict and the strike position from the PX4 estimate.
@@ -32,7 +33,7 @@ Tentative, following the ICST 2027 Challenge Competition Track schedule. Deadlin
 | --- | --- |
 | competition opens | 1 November 2026 |
 | live scoring of submissions | from the opening to the submission deadline |
-| submission deadline | 15 January 2027 |
+| submission deadline | ~~15 January 2027~~ **22 January 2027** (extended) |
 | final re-evaluation of each team's best submission | between the deadline and the notification |
 | notification to participants | 15 February 2027 |
 | tool papers and competition report | 28 February 2027 |
@@ -222,7 +223,7 @@ The full collection with depth images, maps and autopilot logs (17.8 GB) is on H
 
 A team that wants to keep its approach confidential until the deadline can submit privately instead, by sharing a private GitHub repository with the organizers as collaborators or by sending a restricted-access link to the same files. Write to the organizers by email (see [Organizers and contact](#organizers-and-contact)) before the first private submission to agree which accounts to add. Private submissions are evaluated and scored in the same way as pull requests.
 
-Submissions close on 15 January 2027, anywhere on Earth. Participating teams may be invited to submit a tool paper of 2 to 4 pages, including references, in the ICST format. Results are presented at ICST 2027.
+Submissions close on 22 January 2027, anywhere on Earth. Participating teams may be invited to submit a tool paper of 2 to 4 pages, including references, in the ICST format. The ICST proceedings are published in [IEEE Xplore](https://ieeexplore.ieee.org/xpl/conhome/10988917/proceeding). Results are presented at ICST 2027.
 
 Like the UAV testing tracks held at SBFT and ICST since 2024 ([SBFT 2024](https://doi.org/10.1145/3643659.3643931), [SBFT 2025](https://doi.org/10.1109/SBFT66712.2025.00007), [ICST 2025](https://doi.org/10.1109/ICST62969.2025.10988922), [SBFT 2026](https://doi.org/10.1145/3786155.3795696), [ICST 2026](https://doi.org/10.1109/ICST69053.2026.00073)), this track asks participants to submit test generators. It keeps that task and changes the system under test and the failure oracle.
 
