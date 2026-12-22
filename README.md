@@ -40,6 +40,10 @@ Tentative, following the ICST 2027 Challenge Competition Track schedule. Deadlin
 | camera-ready | 7 March 2027 |
 | presentation at ICST 2027, San Sebastián, Spain | 17 to 21 May 2027 |
 
+[![Website of ICST 2027 with the Kursaal in San Sebastián](docs/figures/icst2027_venue.jpg)](https://conf.researchr.org/home/icst-2027)
+
+*The Kursaal in San Sebastián, the venue of [ICST 2027](https://conf.researchr.org/home/icst-2027). Conference website, photo by Aitor Arrieta, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+
 ## How a submission is evaluated
 
 ![Evaluation pipeline](docs/figures/workflow.png)
