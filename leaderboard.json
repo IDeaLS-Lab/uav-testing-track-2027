@@ -22,76 +22,142 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 6,
+   "place": 12,
    "submitted_by": "Sample tool"
   }
  ],
  "entries": [
   {
-   "name": "lexho2",
-   "label": "uavgen-b4",
+   "name": "lexho4",
+   "label": "uavgen-b11-max",
    "team": "Lexxxxx",
    "submitted_by": "Lexxxxx",
    "runs": [
-    0.5833,
-    0.625,
-    0.5833
+    0.7917,
+    0.8333,
+    0.6667
    ],
    "metrics": {
-    "mech_rate": 0.597,
+    "mech_rate": 0.764,
     "mechanism": 0.833,
-    "severity": 0.478,
-    "crash": 0.75,
-    "output_div": 0.187,
-    "input_div": 0.531,
+    "severity": 0.435,
+    "crash": 0.917,
+    "output_div": 0.172,
+    "input_div": 0.51,
     "validity": 1.0
    },
    "flights": 60,
    "place": 1
   },
   {
-   "name": "krichi3",
-   "label": "krichi-boundary-v3",
-   "team": "KRICHI",
-   "submitted_by": "KRICHI",
+   "name": "bedo",
+   "label": "bedo-v1",
+   "team": "LEE Hyeonmin",
+   "submitted_by": "LEE Hyeonmin",
    "runs": [
-    0.5417,
-    0.625,
+    0.6667,
+    0.6667,
     0.5833
    ],
    "metrics": {
-    "mech_rate": 0.583,
+    "mech_rate": 0.639,
     "mechanism": 0.833,
-    "severity": 0.408,
-    "crash": 0.683,
-    "output_div": 0.209,
-    "input_div": 0.549,
+    "severity": 0.553,
+    "crash": 0.833,
+    "output_div": 0.224,
+    "input_div": 0.582,
     "validity": 1.0
    },
    "flights": 60,
    "place": 2
   },
   {
-   "name": "alejandro2",
-   "label": "alejandro-merino-v2",
-   "team": "Alejandro Merino",
-   "submitted_by": "Alejandro Merino",
+   "name": "krichi4",
+   "label": "krichi-boundary-v4",
+   "team": "KRICHI",
+   "submitted_by": "KRICHI",
    "runs": [
+    0.4167,
     0.5417,
-    0.5,
-    0.5
+    0.625
    ],
    "metrics": {
-    "mech_rate": 0.514,
-    "mechanism": 0.833,
-    "severity": 0.551,
-    "crash": 0.567,
-    "output_div": 0.24,
-    "input_div": 0.477,
+    "mech_rate": 0.528,
+    "mechanism": 0.778,
+    "severity": 0.585,
+    "crash": 0.6,
+    "output_div": 0.26,
+    "input_div": 0.521,
     "validity": 1.0
    },
    "flights": 60,
    "place": 3
+  },
+  {
+   "name": "alejandro3",
+   "label": "alejandro-merino-v3",
+   "team": "Alejandro Merino",
+   "submitted_by": "Alejandro Merino",
+   "runs": [
+    0.4583,
+    0.5417,
+    0.5417
+   ],
+   "metrics": {
+    "mech_rate": 0.514,
+    "mechanism": 0.833,
+    "severity": 0.474,
+    "crash": 0.817,
+    "output_div": 0.191,
+    "input_div": 0.508,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 4
+  },
+  {
+   "name": "lemon",
+   "label": "lemonxiny55 v1",
+   "team": "lemonxiny55",
+   "submitted_by": "lemonxiny55",
+   "runs": [
+    0.5417,
+    0.4167,
+    0.5833
+   ],
+   "metrics": {
+    "mech_rate": 0.514,
+    "mechanism": 0.778,
+    "severity": 0.667,
+    "crash": 0.733,
+    "output_div": 0.242,
+    "input_div": 0.438,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 4
+  },
+  {
+   "name": "dipper",
+   "label": "trapline-v1",
+   "team": "dipper13579",
+   "submitted_by": "dipper13579",
+   "runs": [
+    0.5,
+    0.4583,
+    0.5833
+   ],
+   "metrics": {
+    "mech_rate": 0.514,
+    "mechanism": 0.778,
+    "severity": 0.544,
+    "crash": 0.683,
+    "output_div": 0.223,
+    "input_div": 0.51,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 4
   },
   {
    "name": "isamu",
@@ -101,10 +167,10 @@
    "runs": [
     0.5344,
     0.538,
-    0.413
+    0.375
    ],
    "metrics": {
-    "mech_rate": 0.495,
+    "mech_rate": 0.482,
     "mechanism": 0.833,
     "severity": 0.77,
     "crash": 0.95,
@@ -113,7 +179,51 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 4
+   "place": 7
+  },
+  {
+   "name": "nova",
+   "label": "NovaGen",
+   "team": "Pegasus-Nova",
+   "submitted_by": "Pegasus-Nova",
+   "runs": [
+    0.4583,
+    0.4583,
+    0.4583
+   ],
+   "metrics": {
+    "mech_rate": 0.458,
+    "mechanism": 0.833,
+    "severity": 0.753,
+    "crash": 0.75,
+    "output_div": 0.246,
+    "input_div": 0.482,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 8
+  },
+  {
+   "name": "gesad",
+   "label": "GESAD-Gen",
+   "team": "GESAD",
+   "submitted_by": "GESAD",
+   "runs": [
+    0.4167,
+    0.4583,
+    0.3333
+   ],
+   "metrics": {
+    "mech_rate": 0.403,
+    "mechanism": 0.778,
+    "severity": 0.496,
+    "crash": 0.7,
+    "output_div": 0.234,
+    "input_div": 0.51,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 9
   },
   {
    "name": "kavi",
@@ -135,7 +245,29 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 5
+   "place": 10
+  },
+  {
+   "name": "zhang",
+   "label": "Coverage Portfolio v1",
+   "team": "Trible_Zhang",
+   "submitted_by": "Trible_Zhang",
+   "runs": [
+    0.25,
+    0.25,
+    0.2083
+   ],
+   "metrics": {
+    "mech_rate": 0.236,
+    "mechanism": 0.611,
+    "severity": 0.505,
+    "crash": 0.4,
+    "output_div": 0.273,
+    "input_div": 0.541,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 10
   }
  ],
  "tie_note": "Entries and sample tools are ranked together by failure breadth, highest first. Entries with equal breadth share a place."
