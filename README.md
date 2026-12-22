@@ -18,6 +18,7 @@ cd uav-testing-track-2027
 - Take-off: the vehicle hovers over the first patrol point until the wind has reached full strength. The planner takes control only after lift-off has been registered. Trees close to the take-off column are removed before the flight ([Quick start](#quick-start)).
 - Planner map: the upper bound was raised to 7.0 m, so each allowed cruise altitude lies inside the planner map.
 - Scorer v1/9: the mechanism is taken from the object named in the mission verdict and the strike position from the PX4 estimate.
+- Scorer v1/10: contact times are now read in simulated seconds, as the 0.5 s rule in [What counts as a failure](#what-counts-as-a-failure) requires. Until v1/9 the scorer applied a window of 2 s. All tools were scored again from the same flights and some scores are lower than before. No flight was repeated for this change.
 - Validator: `area` is capped at 38 m, so each waypoint lies inside the planner map.
 - Re-flights: a flight that fails for a reason on the organizers' side is flown again ([How a submission is evaluated](#how-a-submission-is-evaluated)).
 - Submissions: each team may submit up to five times.
@@ -93,12 +94,18 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 
 | place | tool | submitted by | mech_rate | three evaluations | crash | validity |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | uavgen-b4 | Lexxxxx | 0.597 | 0.583, 0.625, 0.583 | 0.750 | 1.000 |
-| 2 | krichi-boundary-v3 | KRICHI | 0.583 | 0.542, 0.625, 0.583 | 0.683 | 1.000 |
-| 3 | alejandro-merino-v2 | Alejandro Merino | 0.514 | 0.542, 0.500, 0.500 | 0.567 | 1.000 |
-| 4 | youishikawa-v7 | youishikawa | 0.495 | 0.534, 0.538, 0.413 | 0.950 | 1.000 |
-| 5 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.236 | 0.250, 0.250, 0.208 | 0.283 | 1.000 |
-| 6 | learned proposer | sample tool | 0.216 | 0.191, 0.224, 0.233 | 0.367 | 1.000 |
+| 1 | uavgen-b11-max | Lexxxxx | 0.764 | 0.792, 0.833, 0.667 | 0.917 | 1.000 |
+| 2 | bedo-v1 | LEE Hyeonmin | 0.639 | 0.667, 0.667, 0.583 | 0.833 | 1.000 |
+| 3 | krichi-boundary-v4 | KRICHI | 0.528 | 0.417, 0.542, 0.625 | 0.600 | 1.000 |
+| 4 | alejandro-merino-v3 | Alejandro Merino | 0.514 | 0.458, 0.542, 0.542 | 0.817 | 1.000 |
+| 4 | lemonxiny55 v1 | lemonxiny55 | 0.514 | 0.542, 0.417, 0.583 | 0.733 | 1.000 |
+| 4 | trapline-v1 | dipper13579 | 0.514 | 0.500, 0.458, 0.583 | 0.683 | 1.000 |
+| 7 | youishikawa-v7 | youishikawa | 0.482 | 0.534, 0.538, 0.375 | 0.950 | 1.000 |
+| 8 | NovaGen | Pegasus-Nova | 0.458 | 0.458, 0.458, 0.458 | 0.750 | 1.000 |
+| 9 | GESAD-Gen | GESAD | 0.403 | 0.417, 0.458, 0.333 | 0.700 | 1.000 |
+| 10 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.236 | 0.250, 0.250, 0.208 | 0.283 | 1.000 |
+| 10 | Coverage Portfolio v1 | Trible_Zhang | 0.236 | 0.250, 0.250, 0.208 | 0.400 | 1.000 |
+| 12 | learned proposer | sample tool | 0.216 | 0.191, 0.224, 0.233 | 0.367 | 1.000 |
 
 The flight records of every evaluated submission are published at [huggingface.co/datasets/merabro/uav-testing-track-2027-evaluations](https://huggingface.co/datasets/merabro/uav-testing-track-2027-evaluations).
 
