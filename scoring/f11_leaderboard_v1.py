@@ -44,7 +44,7 @@ import os
 import re
 import math, json, argparse
 
-ACCEPTED_SCORER = "f11_score_v1/9"
+ACCEPTED_SCORER = "f11_score_v1/10"
 SAFE = re.compile(r"[A-Za-z0-9_-]{1,64}\Z")
 RANK_KEY = "mech_rate"
 # The validator is the gate; validity is reported. A lost flight is excluded from coverage already.

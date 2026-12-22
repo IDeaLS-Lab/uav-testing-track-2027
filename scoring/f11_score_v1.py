@@ -45,9 +45,11 @@ SEV_ANCHOR = 1.5
 TRUNK = {"Birch_obj": 0.042, "Pine_obj": 0.084, "Spruce_obj": 0.101}
 # phenotypes demonstrated reachable on this bench, from the mechanism probe and the widened
 # collection. A submission cannot be credited for a phenotype outside this set.
-SCORER_VERSION = "f11_score_v1/9"   # /9: terminating contact and strike position taken from the
+SCORER_VERSION = "f11_score_v1/10"  # /10: contact times converted from journal to simulated seconds;
+                                    # /9: terminating contact and strike position taken from the
                                     #     mission verdict (issues 13 and 15);
-                                    # /8: rank key is phase-split, corridor-banded coverage;
+                                    # /8: rank key is phase-split, corridor-banded coverage,
+                                    #     saturation rate back to 0.10;
                                     # /7: saturation rate 0.10 -> 0.15; /6: the provisional
                                     # total and its weights are gone; /4: square-root credit
                                     # /5: rarity normalised by its achievable maximum; input_div
@@ -96,6 +98,8 @@ def seg(p, a, b):
 # over 0.05, 0.10, 0.25, 0.50, 1.00 and 2.00 s the coverage ordering is IDENTICAL (narrow > mixed >
 # poler) and only the absolute values move. The conclusion does not rest on this constant.
 PHENO_WINDOW = 0.5
+# The contact journal advances one 4 ms step per 16 ms frame, a quarter of simulated time.
+JOURNAL_RATE = 0.25
 AMBIGUOUS = []          # flights where a latched climb-phase terrain contact clouds attribution
 NO_EVIDENCE = []        # collision flights with no readable contact evidence: scored, but reported
 NO_VERDICT = []         # collision flights whose verdict matched no journal key: earliest contact used
@@ -182,7 +186,7 @@ def phenotypes(sd, outcome):
     t0 = min(times[k] for k in (vk or known))
     for k in j:
         t = times.get(k)
-        if t is not None and abs(t - t0) <= PHENO_WINDOW:
+        if t is not None and abs(t - t0) / JOURNAL_RATE <= PHENO_WINDOW:
             caused.add(classify(k))       # rotor and body contacting together at the same strike
         else:
             exposure.add(classify(k))
@@ -194,18 +198,7 @@ def phenotypes(sd, outcome):
     return caused, exposure
 
 
-# Per-flight rate at which a phenotype earns full credit. Raised from 0.10 after a calibration run
-# of four reference generators found the metric nearly maxed: a hand-written baseline scored 0.908 of
-# a possible 1.000 and sat two flights from perfect, so the top of a leaderboard would have been ties
-# broken by the tiebreak rather than by coverage. For comparison the SDC tool competition's winner
-# scored 0.41 on a normalised scale.
-#
-# 0.15 and not higher, which is the opposite of the obvious move. Raising the rate lowers every score
-# but also lowers the best score anyone can reach, because the budget is twenty flights: at 0.20 a
-# phenotype needs four flights and all six need twenty-four, so a perfect score becomes impossible
-# and the achievable maximum falls to 0.911. Room above the best reference arm is then 0.092, exactly
-# what it was before. At 0.30 the room shrinks to 0.048. At 0.15 a phenotype needs three flights and
-# all six need eighteen, which fits, the maximum stays reachable, and the room is 0.136.
+# Share of flights at which a phenotype earns full credit, the 0.10 of the README formula.
 SAT_RATE = 0.10
 
 
