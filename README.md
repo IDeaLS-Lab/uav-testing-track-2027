@@ -103,7 +103,7 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | 2 | bedo-v1 | LEE Hyeonmin | 0.639 | 0.667, 0.667, 0.583 | 0.833 | 1.000 |
 | 3 | krichi-boundary-v4 | KRICHI | 0.528 | 0.417, 0.542, 0.625 | 0.600 | 1.000 |
 | 4 | alejandro-merino-v3 | Alejandro Merino | 0.514 | 0.458, 0.542, 0.542 | 0.817 | 1.000 |
-| 4 | lemonxiny55 v1 | lemonxiny55 | 0.514 | 0.542, 0.417, 0.583 | 0.733 | 1.000 |
+| 4 | LemonUAV v1 | LemonPotato | 0.514 | 0.542, 0.417, 0.583 | 0.733 | 1.000 |
 | 4 | trapline-v1 | dipper13579 | 0.514 | 0.500, 0.458, 0.583 | 0.683 | 1.000 |
 | 7 | youishikawa-v7 | youishikawa | 0.482 | 0.534, 0.538, 0.375 | 0.950 | 1.000 |
 | 8 | NovaGen | Pegasus-Nova | 0.458 | 0.458, 0.458, 0.458 | 0.750 | 1.000 |
