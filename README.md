@@ -48,7 +48,7 @@ Tentative, following the ICST 2027 Challenge Competition Track schedule. Deadlin
 
 ![Evaluation pipeline](docs/figures/workflow.png)
 
-Each submission is evaluated as it arrives: the generator runs on a seed that is not disclosed in advance and writes twenty scenarios. `validate.py` checks them before any simulation time is spent. Each accepted scenario is flown three times, sixty flights in all, with a limit of 1320 s per flight including simulator start-up. A flight that fails for a reason on the organizers' side is flown again, up to five attempts in all. The first clean attempt counts. Such reasons are that the simulator stops, the map service does not answer, the vehicle strikes something or fails to lift off before the planner takes control, or the simulation falls more than 0.5 s behind real time before the outcome is decided. A flight that fails for a reason in the scenario counts as invalid for that repeat.
+Each submission is evaluated as it arrives: the generator runs on a seed that is not disclosed in advance and writes twenty scenarios. `validate.py` checks them before any simulation time is spent. Each accepted scenario is flown three times, sixty flights in all, with a limit of 1320 s per flight including simulator start-up. A flight that fails for a reason on the organizers' side is flown again, up to five attempts in all. The first clean attempt counts. Such reasons are that the simulator stops, the map service does not answer, the planner process crashes, the vehicle strikes something or fails to lift off before the planner takes control, or the simulation falls more than 0.5 s behind real time before the outcome is decided. A flight that fails for a reason in the scenario counts as invalid for that repeat.
 
 Scores appear on the live scoreboard of the track site as soon as they are computed. A team may submit up to five times. After the deadline each team's best-scoring submission is evaluated again on a new undisclosed seed, with twenty scenarios flown three times each as in live scoring; that evaluation decides the final ranking, so a score that was high by chance on the live board does not carry over.
 
@@ -246,7 +246,7 @@ Like the UAV testing tracks held at SBFT and ICST since 2024 ([SBFT 2024](https:
 
 ## Awards
 
-The teams in the first three places of the final ranking receive prizes.
+The teams in the first three places of the final ranking receive cash prizes. Every submitted tool receives a certificate of participation.
 
 ## Organizers and contact
 
