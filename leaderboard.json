@@ -22,7 +22,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 14,
+   "place": 15,
    "submitted_by": "Sample tool"
   }
  ],
@@ -160,6 +160,28 @@
    "place": 6
   },
   {
+   "name": "lee",
+   "label": "forest-aware-v1",
+   "team": "lee2017-bit",
+   "submitted_by": "lee2017-bit",
+   "runs": [
+    0.625,
+    0.5417,
+    0.5833
+   ],
+   "metrics": {
+    "mech_rate": 0.583,
+    "mechanism": 0.833,
+    "severity": 0.593,
+    "crash": 0.8,
+    "output_div": 0.245,
+    "input_div": 0.459,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 6
+  },
+  {
    "name": "gesad2",
    "label": "GESAD-Gen submissao-2",
    "team": "GESAD",
@@ -179,7 +201,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 7
+   "place": 8
   },
   {
    "name": "forest",
@@ -201,7 +223,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 8
+   "place": 9
   },
   {
    "name": "krichi4",
@@ -223,7 +245,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 9
+   "place": 10
   },
   {
    "name": "alejandro3",
@@ -245,7 +267,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 10
+   "place": 11
   },
   {
    "name": "isamu",
@@ -267,7 +289,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 11
+   "place": 12
   },
   {
    "name": "nova",
@@ -289,7 +311,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 12
+   "place": 13
   },
   {
    "name": "kavi",
@@ -311,7 +333,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 13
+   "place": 14
   }
  ],
  "tie_note": "Entries and sample tools are ranked together by failure breadth, highest first. Entries with equal breadth share a place."
