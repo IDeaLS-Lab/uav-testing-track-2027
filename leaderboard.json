@@ -22,7 +22,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 13,
+   "place": 14,
    "submitted_by": "Sample tool"
   }
  ],
@@ -50,6 +50,28 @@
    "place": 1
   },
   {
+   "name": "won",
+   "label": "won-scene-aware-v1",
+   "team": "won team",
+   "submitted_by": "won team",
+   "runs": [
+    0.6667,
+    0.7083,
+    0.7083
+   ],
+   "metrics": {
+    "mech_rate": 0.694,
+    "mechanism": 0.833,
+    "severity": 0.551,
+    "crash": 0.817,
+    "output_div": 0.184,
+    "input_div": 0.514,
+    "validity": 0.983
+   },
+   "flights": 59,
+   "place": 2
+  },
+  {
    "name": "lemon2",
    "label": "LemonUAV v2",
    "team": "LemonPotato",
@@ -69,7 +91,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 2
+   "place": 3
   },
   {
    "name": "bedo",
@@ -91,7 +113,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 3
+   "place": 4
   },
   {
    "name": "dipper2",
@@ -113,7 +135,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 4
+   "place": 5
   },
   {
    "name": "zhang2",
@@ -135,7 +157,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 5
+   "place": 6
   },
   {
    "name": "gesad2",
@@ -157,7 +179,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 6
+   "place": 7
   },
   {
    "name": "forest",
@@ -179,7 +201,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 7
+   "place": 8
   },
   {
    "name": "krichi4",
@@ -201,7 +223,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 8
+   "place": 9
   },
   {
    "name": "alejandro3",
@@ -223,7 +245,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 9
+   "place": 10
   },
   {
    "name": "isamu",
@@ -245,7 +267,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 10
+   "place": 11
   },
   {
    "name": "nova",
@@ -267,7 +289,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 11
+   "place": 12
   },
   {
    "name": "kavi",
@@ -289,7 +311,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 12
+   "place": 13
   }
  ],
  "tie_note": "Entries and sample tools are ranked together by failure breadth, highest first. Entries with equal breadth share a place."
