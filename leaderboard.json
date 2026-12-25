@@ -22,7 +22,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 12,
+   "place": 13,
    "submitted_by": "Sample tool"
   }
  ],
@@ -50,6 +50,28 @@
    "place": 1
   },
   {
+   "name": "lemon2",
+   "label": "LemonUAV v2",
+   "team": "LemonPotato",
+   "submitted_by": "LemonPotato",
+   "runs": [
+    0.6667,
+    0.7083,
+    0.625
+   ],
+   "metrics": {
+    "mech_rate": 0.667,
+    "mechanism": 0.833,
+    "severity": 0.59,
+    "crash": 0.783,
+    "output_div": 0.195,
+    "input_div": 0.503,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 2
+  },
+  {
    "name": "bedo",
    "label": "bedo-v1",
    "team": "LEE Hyeonmin",
@@ -69,7 +91,95 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 2
+   "place": 3
+  },
+  {
+   "name": "dipper2",
+   "label": "trapline-v2",
+   "team": "dipper13579",
+   "submitted_by": "dipper13579",
+   "runs": [
+    0.625,
+    0.6667,
+    0.5833
+   ],
+   "metrics": {
+    "mech_rate": 0.625,
+    "mechanism": 0.833,
+    "severity": 0.456,
+    "crash": 0.867,
+    "output_div": 0.21,
+    "input_div": 0.498,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 4
+  },
+  {
+   "name": "zhang2",
+   "label": "Coverage Portfolio v3",
+   "team": "Trible_Zhang",
+   "submitted_by": "Trible_Zhang",
+   "runs": [
+    0.5833,
+    0.5417,
+    0.625
+   ],
+   "metrics": {
+    "mech_rate": 0.583,
+    "mechanism": 0.833,
+    "severity": 0.31,
+    "crash": 0.75,
+    "output_div": 0.239,
+    "input_div": 0.442,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 5
+  },
+  {
+   "name": "gesad2",
+   "label": "GESAD-Gen submissao-2",
+   "team": "GESAD",
+   "submitted_by": "GESAD",
+   "runs": [
+    0.5417,
+    0.5833,
+    0.5833
+   ],
+   "metrics": {
+    "mech_rate": 0.569,
+    "mechanism": 0.833,
+    "severity": 0.61,
+    "crash": 0.733,
+    "output_div": 0.221,
+    "input_div": 0.537,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 6
+  },
+  {
+   "name": "forest",
+   "label": "forest-foresight",
+   "team": "Forest-foresight",
+   "submitted_by": "Forest-foresight",
+   "runs": [
+    0.5417,
+    0.625,
+    0.4583
+   ],
+   "metrics": {
+    "mech_rate": 0.542,
+    "mechanism": 0.833,
+    "severity": 0.604,
+    "crash": 0.783,
+    "output_div": 0.239,
+    "input_div": 0.427,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 7
   },
   {
    "name": "krichi4",
@@ -91,7 +201,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 3
+   "place": 8
   },
   {
    "name": "alejandro3",
@@ -113,51 +223,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 4
-  },
-  {
-   "name": "lemon",
-   "label": "LemonUAV v1",
-   "team": "LemonPotato",
-   "submitted_by": "LemonPotato",
-   "runs": [
-    0.5417,
-    0.4167,
-    0.5833
-   ],
-   "metrics": {
-    "mech_rate": 0.514,
-    "mechanism": 0.778,
-    "severity": 0.667,
-    "crash": 0.733,
-    "output_div": 0.242,
-    "input_div": 0.438,
-    "validity": 1.0
-   },
-   "flights": 60,
-   "place": 4
-  },
-  {
-   "name": "dipper",
-   "label": "trapline-v1",
-   "team": "dipper13579",
-   "submitted_by": "dipper13579",
-   "runs": [
-    0.5,
-    0.4583,
-    0.5833
-   ],
-   "metrics": {
-    "mech_rate": 0.514,
-    "mechanism": 0.778,
-    "severity": 0.544,
-    "crash": 0.683,
-    "output_div": 0.223,
-    "input_div": 0.51,
-    "validity": 1.0
-   },
-   "flights": 60,
-   "place": 4
+   "place": 9
   },
   {
    "name": "isamu",
@@ -179,7 +245,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 7
+   "place": 10
   },
   {
    "name": "nova",
@@ -201,29 +267,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 8
-  },
-  {
-   "name": "gesad",
-   "label": "GESAD-Gen",
-   "team": "GESAD",
-   "submitted_by": "GESAD",
-   "runs": [
-    0.4167,
-    0.4583,
-    0.3333
-   ],
-   "metrics": {
-    "mech_rate": 0.403,
-    "mechanism": 0.778,
-    "severity": 0.496,
-    "crash": 0.7,
-    "output_div": 0.234,
-    "input_div": 0.51,
-    "validity": 1.0
-   },
-   "flights": 60,
-   "place": 9
+   "place": 11
   },
   {
    "name": "kavi",
@@ -245,29 +289,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 10
-  },
-  {
-   "name": "zhang",
-   "label": "Coverage Portfolio v1",
-   "team": "Trible_Zhang",
-   "submitted_by": "Trible_Zhang",
-   "runs": [
-    0.25,
-    0.25,
-    0.2083
-   ],
-   "metrics": {
-    "mech_rate": 0.236,
-    "mechanism": 0.611,
-    "severity": 0.505,
-    "crash": 0.4,
-    "output_div": 0.273,
-    "input_div": 0.541,
-    "validity": 1.0
-   },
-   "flights": 60,
-   "place": 10
+   "place": 12
   }
  ],
  "tie_note": "Entries and sample tools are ranked together by failure breadth, highest first. Entries with equal breadth share a place."
