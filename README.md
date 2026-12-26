@@ -100,20 +100,21 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | place | tool | submitted by | mech_rate | three evaluations | crash | validity |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | uavgen-b11-max | Lexxxxx | 0.764 | 0.792, 0.833, 0.667 | 0.917 | 1.000 |
-| 2 | won-scene-aware-v1 | won team | 0.694 | 0.667, 0.708, 0.708 | 0.817 | 0.983 |
-| 3 | LemonUAV v2 | LemonPotato | 0.667 | 0.667, 0.708, 0.625 | 0.783 | 1.000 |
-| 4 | bedo-v1 | LEE Hyeonmin | 0.639 | 0.667, 0.667, 0.583 | 0.833 | 1.000 |
-| 5 | trapline-v2 | dipper13579 | 0.625 | 0.625, 0.667, 0.583 | 0.867 | 1.000 |
-| 6 | Coverage Portfolio v3 | Trible_Zhang | 0.583 | 0.583, 0.542, 0.625 | 0.750 | 1.000 |
-| 6 | forest-aware-v1 | lee2017-bit | 0.583 | 0.625, 0.542, 0.583 | 0.800 | 1.000 |
-| 8 | GESAD-Gen submissao-2 | GESAD | 0.569 | 0.542, 0.583, 0.583 | 0.733 | 1.000 |
+| 2 | GESAD-Gen submissao-3 | GESAD | 0.722 | 0.667, 0.708, 0.792 | 0.850 | 1.000 |
+| 3 | won-scene-aware-v1 | won team | 0.694 | 0.667, 0.708, 0.708 | 0.817 | 0.983 |
+| 4 | LemonUAV v2 | LemonPotato | 0.667 | 0.667, 0.708, 0.625 | 0.783 | 1.000 |
+| 5 | bedo-v1 | LEE Hyeonmin | 0.639 | 0.667, 0.667, 0.583 | 0.833 | 1.000 |
+| 6 | trapline-v2 | dipper13579 | 0.625 | 0.625, 0.667, 0.583 | 0.867 | 1.000 |
+| 7 | Coverage Portfolio v3 | Trible_Zhang | 0.583 | 0.583, 0.542, 0.625 | 0.750 | 1.000 |
+| 7 | forest-aware-v1 | lee2017-bit | 0.583 | 0.625, 0.542, 0.583 | 0.800 | 1.000 |
 | 9 | forest-foresight | Forest-foresight | 0.542 | 0.542, 0.625, 0.458 | 0.783 | 1.000 |
 | 10 | krichi-boundary-v4 | KRICHI | 0.528 | 0.417, 0.542, 0.625 | 0.600 | 1.000 |
 | 11 | alejandro-merino-v3 | Alejandro Merino | 0.514 | 0.458, 0.542, 0.542 | 0.817 | 1.000 |
 | 12 | youishikawa-v7 | youishikawa | 0.482 | 0.534, 0.538, 0.375 | 0.950 | 1.000 |
 | 13 | NovaGen | Pegasus-Nova | 0.458 | 0.458, 0.458, 0.458 | 0.750 | 1.000 |
-| 14 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.236 | 0.250, 0.250, 0.208 | 0.283 | 1.000 |
-| 15 | learned proposer | sample tool | 0.216 | 0.191, 0.224, 0.233 | 0.367 | 1.000 |
+| 14 | yakawlang-portfolio-v1 | Sayed Salahuddin Ayubi | 0.361 | 0.333, 0.333, 0.417 | 0.450 | 1.000 |
+| 15 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.236 | 0.250, 0.250, 0.208 | 0.283 | 1.000 |
+| 16 | learned proposer | sample tool | 0.216 | 0.191, 0.224, 0.233 | 0.367 | 1.000 |
 
 won-scene-aware-v1: one flight (evaluation 2, scenario s012) has no counted attempt for a reason on the organizers' side. None of its five attempts was clean, so 59 of the 60 flights count and the validity is below 1.
 
