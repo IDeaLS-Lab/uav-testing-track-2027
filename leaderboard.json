@@ -50,6 +50,28 @@
    "place": 1
   },
   {
+   "name": "lee2",
+   "label": "seed-aware-v2",
+   "team": "lee2017-bit",
+   "submitted_by": "lee2017-bit",
+   "runs": [
+    0.7917,
+    0.75,
+    0.7917
+   ],
+   "metrics": {
+    "mech_rate": 0.778,
+    "mechanism": 0.833,
+    "severity": 0.428,
+    "crash": 0.917,
+    "output_div": 0.168,
+    "input_div": 0.542,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 2
+  },
+  {
    "name": "lexho4",
    "label": "uavgen-b11-max",
    "team": "Lexxxxx",
@@ -69,7 +91,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 2
+   "place": 3
   },
   {
    "name": "gesad3",
@@ -91,7 +113,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 3
+   "place": 4
   },
   {
    "name": "won",
@@ -113,7 +135,7 @@
     "validity": 0.983
    },
    "flights": 59,
-   "place": 4
+   "place": 5
   },
   {
    "name": "lemon2",
@@ -135,7 +157,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 5
+   "place": 6
   },
   {
    "name": "bedo",
@@ -157,7 +179,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 6
+   "place": 7
   },
   {
    "name": "dipper2",
@@ -179,7 +201,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 7
+   "place": 8
   },
   {
    "name": "zhang2",
@@ -201,29 +223,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 8
-  },
-  {
-   "name": "lee",
-   "label": "forest-aware-v1",
-   "team": "lee2017-bit",
-   "submitted_by": "lee2017-bit",
-   "runs": [
-    0.625,
-    0.5417,
-    0.5833
-   ],
-   "metrics": {
-    "mech_rate": 0.583,
-    "mechanism": 0.833,
-    "severity": 0.593,
-    "crash": 0.8,
-    "output_div": 0.245,
-    "input_div": 0.459,
-    "validity": 1.0
-   },
-   "flights": 60,
-   "place": 8
+   "place": 9
   },
   {
    "name": "forest",
