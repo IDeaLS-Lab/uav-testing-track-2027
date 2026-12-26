@@ -100,14 +100,14 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | place | tool | submitted by | mech_rate | three evaluations | crash | validity |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | brahmastra-v1 | brahmastra | 0.833 | 0.833, 0.833, 0.833 | 1.000 | 1.000 |
-| 2 | uavgen-b11-max | Lexxxxx | 0.764 | 0.792, 0.833, 0.667 | 0.917 | 1.000 |
-| 3 | GESAD-Gen submissao-3 | GESAD | 0.722 | 0.667, 0.708, 0.792 | 0.850 | 1.000 |
-| 4 | won-scene-aware-v1 | won team | 0.694 | 0.667, 0.708, 0.708 | 0.817 | 0.983 |
-| 5 | LemonUAV v2 | LemonPotato | 0.667 | 0.667, 0.708, 0.625 | 0.783 | 1.000 |
-| 6 | bedo-v1 | LEE Hyeonmin | 0.639 | 0.667, 0.667, 0.583 | 0.833 | 1.000 |
-| 7 | trapline-v2 | dipper13579 | 0.625 | 0.625, 0.667, 0.583 | 0.867 | 1.000 |
-| 8 | Coverage Portfolio v3 | Trible_Zhang | 0.583 | 0.583, 0.542, 0.625 | 0.750 | 1.000 |
-| 8 | forest-aware-v1 | lee2017-bit | 0.583 | 0.625, 0.542, 0.583 | 0.800 | 1.000 |
+| 2 | seed-aware-v2 | lee2017-bit | 0.778 | 0.792, 0.750, 0.792 | 0.917 | 1.000 |
+| 3 | uavgen-b11-max | Lexxxxx | 0.764 | 0.792, 0.833, 0.667 | 0.917 | 1.000 |
+| 4 | GESAD-Gen submissao-3 | GESAD | 0.722 | 0.667, 0.708, 0.792 | 0.850 | 1.000 |
+| 5 | won-scene-aware-v1 | won team | 0.694 | 0.667, 0.708, 0.708 | 0.817 | 0.983 |
+| 6 | LemonUAV v2 | LemonPotato | 0.667 | 0.667, 0.708, 0.625 | 0.783 | 1.000 |
+| 7 | bedo-v1 | LEE Hyeonmin | 0.639 | 0.667, 0.667, 0.583 | 0.833 | 1.000 |
+| 8 | trapline-v2 | dipper13579 | 0.625 | 0.625, 0.667, 0.583 | 0.867 | 1.000 |
+| 9 | Coverage Portfolio v3 | Trible_Zhang | 0.583 | 0.583, 0.542, 0.625 | 0.750 | 1.000 |
 | 10 | forest-foresight | Forest-foresight | 0.542 | 0.542, 0.625, 0.458 | 0.783 | 1.000 |
 | 11 | krichi-boundary-v4 | KRICHI | 0.528 | 0.417, 0.542, 0.625 | 0.600 | 1.000 |
 | 12 | alejandro-merino-v3 | Alejandro Merino | 0.514 | 0.458, 0.542, 0.542 | 0.817 | 1.000 |
