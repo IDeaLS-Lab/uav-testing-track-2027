@@ -22,11 +22,33 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 16,
+   "place": 17,
    "submitted_by": "Sample tool"
   }
  ],
  "entries": [
+  {
+   "name": "brahma",
+   "label": "brahmastra-v1",
+   "team": "brahmastra",
+   "submitted_by": "brahmastra",
+   "runs": [
+    0.8333,
+    0.8333,
+    0.8333
+   ],
+   "metrics": {
+    "mech_rate": 0.833,
+    "mechanism": 0.833,
+    "severity": 0.445,
+    "crash": 1.0,
+    "output_div": 0.126,
+    "input_div": 0.518,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 1
+  },
   {
    "name": "lexho4",
    "label": "uavgen-b11-max",
@@ -47,7 +69,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 1
+   "place": 2
   },
   {
    "name": "gesad3",
@@ -69,7 +91,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 2
+   "place": 3
   },
   {
    "name": "won",
@@ -91,7 +113,7 @@
     "validity": 0.983
    },
    "flights": 59,
-   "place": 3
+   "place": 4
   },
   {
    "name": "lemon2",
@@ -113,7 +135,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 4
+   "place": 5
   },
   {
    "name": "bedo",
@@ -135,7 +157,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 5
+   "place": 6
   },
   {
    "name": "dipper2",
@@ -157,7 +179,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 6
+   "place": 7
   },
   {
    "name": "zhang2",
@@ -179,7 +201,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 7
+   "place": 8
   },
   {
    "name": "lee",
@@ -201,7 +223,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 7
+   "place": 8
   },
   {
    "name": "forest",
@@ -223,7 +245,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 9
+   "place": 10
   },
   {
    "name": "krichi4",
@@ -245,7 +267,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 10
+   "place": 11
   },
   {
    "name": "alejandro3",
@@ -267,7 +289,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 11
+   "place": 12
   },
   {
    "name": "isamu",
@@ -289,7 +311,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 12
+   "place": 13
   },
   {
    "name": "nova",
@@ -311,7 +333,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 13
+   "place": 14
   },
   {
    "name": "yakaw",
@@ -333,7 +355,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 14
+   "place": 15
   },
   {
    "name": "kavi",
@@ -355,7 +377,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 15
+   "place": 16
   }
  ],
  "tie_note": "Entries and sample tools are ranked together by failure breadth, highest first. Entries with equal breadth share a place."
