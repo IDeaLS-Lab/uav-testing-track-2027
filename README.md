@@ -110,10 +110,10 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | 9 | trapline-v2 | dipper13579 | 0.625 | 0.625, 0.667, 0.583 | 0.867 | 1.000 |
 | 10 | Coverage Portfolio v3 | Trible_Zhang | 0.583 | 0.583, 0.542, 0.625 | 0.750 | 1.000 |
 | 11 | krichi-boundary-v4 | KRICHI | 0.528 | 0.417, 0.542, 0.625 | 0.600 | 1.000 |
-| 12 | alejandro-merino-v3 | Alejandro Merino | 0.514 | 0.458, 0.542, 0.542 | 0.817 | 1.000 |
-| 13 | youishikawa-v7 | youishikawa | 0.482 | 0.534, 0.538, 0.375 | 0.950 | 1.000 |
-| 14 | NovaGen | Pegasus-Nova | 0.458 | 0.458, 0.458, 0.458 | 0.750 | 1.000 |
-| 15 | Yakawlang | Sayed Salahuddin Ayubi | 0.361 | 0.333, 0.333, 0.417 | 0.450 | 1.000 |
+| 11 | Yakawlang v2 | Sayed Salahuddin Ayubi | 0.528 | 0.542, 0.583, 0.458 | 0.700 | 1.000 |
+| 13 | alejandro-merino-v3 | Alejandro Merino | 0.514 | 0.458, 0.542, 0.542 | 0.817 | 1.000 |
+| 14 | youishikawa-v7 | youishikawa | 0.482 | 0.534, 0.538, 0.375 | 0.950 | 1.000 |
+| 15 | NovaGen | Pegasus-Nova | 0.458 | 0.458, 0.458, 0.458 | 0.750 | 1.000 |
 | 16 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.236 | 0.250, 0.250, 0.208 | 0.283 | 1.000 |
 | 17 | learned proposer | sample tool | 0.216 | 0.191, 0.224, 0.233 | 0.367 | 1.000 |
 
