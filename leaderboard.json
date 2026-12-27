@@ -160,6 +160,28 @@
    "place": 6
   },
   {
+   "name": "forest2",
+   "label": "forest-foresight v2",
+   "team": "Forest-foresight",
+   "submitted_by": "Forest-foresight",
+   "runs": [
+    0.6667,
+    0.6667,
+    0.625
+   ],
+   "metrics": {
+    "mech_rate": 0.653,
+    "mechanism": 0.833,
+    "severity": 0.461,
+    "crash": 0.9,
+    "output_div": 0.172,
+    "input_div": 0.496,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 7
+  },
+  {
    "name": "bedo",
    "label": "bedo-v1",
    "team": "LEE Hyeonmin",
@@ -179,7 +201,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 7
+   "place": 8
   },
   {
    "name": "dipper2",
@@ -201,7 +223,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 8
+   "place": 9
   },
   {
    "name": "zhang2",
@@ -220,28 +242,6 @@
     "crash": 0.75,
     "output_div": 0.239,
     "input_div": 0.442,
-    "validity": 1.0
-   },
-   "flights": 60,
-   "place": 9
-  },
-  {
-   "name": "forest",
-   "label": "forest-foresight",
-   "team": "Forest-foresight",
-   "submitted_by": "Forest-foresight",
-   "runs": [
-    0.5417,
-    0.625,
-    0.4583
-   ],
-   "metrics": {
-    "mech_rate": 0.542,
-    "mechanism": 0.833,
-    "severity": 0.604,
-    "crash": 0.783,
-    "output_div": 0.239,
-    "input_div": 0.427,
     "validity": 1.0
    },
    "flights": 60,
