@@ -204,6 +204,28 @@
    "place": 8
   },
   {
+   "name": "yakaw3",
+   "label": "Yakawlang v3",
+   "team": "Sayed Salahuddin Ayubi",
+   "submitted_by": "Sayed Salahuddin Ayubi",
+   "runs": [
+    0.5833,
+    0.7083,
+    0.6667
+   ],
+   "metrics": {
+    "mech_rate": 0.653,
+    "mechanism": 0.833,
+    "severity": 0.529,
+    "crash": 0.667,
+    "output_div": 0.208,
+    "input_div": 0.519,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 8
+  },
+  {
    "name": "bedo",
    "label": "bedo-v1",
    "team": "LEE Hyeonmin",
@@ -223,7 +245,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 9
+   "place": 10
   },
   {
    "name": "dipper2",
@@ -245,7 +267,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 10
+   "place": 11
   },
   {
    "name": "zhang2",
@@ -267,7 +289,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 11
+   "place": 12
   },
   {
    "name": "krichi4",
@@ -289,29 +311,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 12
-  },
-  {
-   "name": "yakaw2",
-   "label": "Yakawlang v2",
-   "team": "Sayed Salahuddin Ayubi",
-   "submitted_by": "Sayed Salahuddin Ayubi",
-   "runs": [
-    0.5417,
-    0.5833,
-    0.4583
-   ],
-   "metrics": {
-    "mech_rate": 0.528,
-    "mechanism": 0.833,
-    "severity": 0.49,
-    "crash": 0.7,
-    "output_div": 0.222,
-    "input_div": 0.481,
-    "validity": 1.0
-   },
-   "flights": 60,
-   "place": 12
+   "place": 13
   },
   {
    "name": "alejandro3",
