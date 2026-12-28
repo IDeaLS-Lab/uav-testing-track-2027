@@ -22,7 +22,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 20,
+   "place": 21,
    "submitted_by": "Sample tool"
   }
  ],
@@ -314,6 +314,28 @@
    "place": 13
   },
   {
+   "name": "kim2",
+   "label": "haneul-mech20",
+   "team": "Kim Jingyu",
+   "submitted_by": "Kim Jingyu",
+   "runs": [
+    0.5417,
+    0.5417,
+    0.625
+   ],
+   "metrics": {
+    "mech_rate": 0.569,
+    "mechanism": 0.833,
+    "severity": 0.454,
+    "crash": 0.7,
+    "output_div": 0.228,
+    "input_div": 0.483,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 14
+  },
+  {
    "name": "krichi4",
    "label": "krichi-boundary-v4",
    "team": "KRICHI",
@@ -333,7 +355,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 14
+   "place": 15
   },
   {
    "name": "alejandro3",
@@ -355,7 +377,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 15
+   "place": 16
   },
   {
    "name": "trellis",
@@ -377,7 +399,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 16
+   "place": 17
   },
   {
    "name": "isamu",
@@ -399,7 +421,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 17
+   "place": 18
   },
   {
    "name": "nova",
@@ -421,7 +443,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 18
+   "place": 19
   },
   {
    "name": "kavi",
@@ -443,7 +465,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 19
+   "place": 20
   }
  ],
  "tie_note": "Entries and sample tools are ranked together by failure breadth, highest first. Entries with equal breadth share a place."
