@@ -107,11 +107,11 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | 6 | won-scene-aware-v1 | won team | 0.694 | 0.667, 0.708, 0.708 | 0.817 | 0.983 |
 | 7 | LemonUAV v2 | LemonPotato | 0.667 | 0.667, 0.708, 0.625 | 0.783 | 1.000 |
 | 8 | forest-foresight v2 | Forest-foresight | 0.653 | 0.667, 0.667, 0.625 | 0.900 | 1.000 |
-| 9 | bedo-v1 | LEE Hyeonmin | 0.639 | 0.667, 0.667, 0.583 | 0.833 | 1.000 |
-| 10 | trapline-v2 | dipper13579 | 0.625 | 0.625, 0.667, 0.583 | 0.867 | 1.000 |
-| 11 | Coverage Portfolio v3 | Trible_Zhang | 0.583 | 0.583, 0.542, 0.625 | 0.750 | 1.000 |
-| 12 | krichi-boundary-v4 | KRICHI | 0.528 | 0.417, 0.542, 0.625 | 0.600 | 1.000 |
-| 12 | Yakawlang v2 | Sayed Salahuddin Ayubi | 0.528 | 0.542, 0.583, 0.458 | 0.700 | 1.000 |
+| 8 | Yakawlang v3 | Sayed Salahuddin Ayubi | 0.653 | 0.583, 0.708, 0.667 | 0.667 | 1.000 |
+| 10 | bedo-v1 | LEE Hyeonmin | 0.639 | 0.667, 0.667, 0.583 | 0.833 | 1.000 |
+| 11 | trapline-v2 | dipper13579 | 0.625 | 0.625, 0.667, 0.583 | 0.867 | 1.000 |
+| 12 | Coverage Portfolio v3 | Trible_Zhang | 0.583 | 0.583, 0.542, 0.625 | 0.750 | 1.000 |
+| 13 | krichi-boundary-v4 | KRICHI | 0.528 | 0.417, 0.542, 0.625 | 0.600 | 1.000 |
 | 14 | alejandro-merino-v3 | Alejandro Merino | 0.514 | 0.458, 0.542, 0.542 | 0.817 | 1.000 |
 | 15 | trellis-v1 | Strongkeep | 0.500 | 0.542, 0.500, 0.458 | 0.600 | 1.000 |
 | 16 | youishikawa-v7 | youishikawa | 0.482 | 0.534, 0.538, 0.375 | 0.950 | 1.000 |
