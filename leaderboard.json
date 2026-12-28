@@ -22,7 +22,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 18,
+   "place": 19,
    "submitted_by": "Sample tool"
   }
  ],
@@ -336,6 +336,28 @@
    "place": 14
   },
   {
+   "name": "trellis",
+   "label": "trellis-v1",
+   "team": "Strongkeep",
+   "submitted_by": "Strongkeep",
+   "runs": [
+    0.5417,
+    0.5,
+    0.4583
+   ],
+   "metrics": {
+    "mech_rate": 0.5,
+    "mechanism": 0.833,
+    "severity": 0.366,
+    "crash": 0.6,
+    "output_div": 0.243,
+    "input_div": 0.537,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 15
+  },
+  {
    "name": "isamu",
    "label": "youishikawa-v7",
    "team": "youishikawa",
@@ -355,7 +377,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 15
+   "place": 16
   },
   {
    "name": "nova",
@@ -377,7 +399,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 16
+   "place": 17
   },
   {
    "name": "kavi",
@@ -399,7 +421,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 17
+   "place": 18
   }
  ],
  "tie_note": "Entries and sample tools are ranked together by failure breadth, highest first. Entries with equal breadth share a place."
