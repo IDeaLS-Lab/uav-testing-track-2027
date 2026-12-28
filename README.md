@@ -113,10 +113,11 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | 12 | krichi-boundary-v4 | KRICHI | 0.528 | 0.417, 0.542, 0.625 | 0.600 | 1.000 |
 | 12 | Yakawlang v2 | Sayed Salahuddin Ayubi | 0.528 | 0.542, 0.583, 0.458 | 0.700 | 1.000 |
 | 14 | alejandro-merino-v3 | Alejandro Merino | 0.514 | 0.458, 0.542, 0.542 | 0.817 | 1.000 |
-| 15 | youishikawa-v7 | youishikawa | 0.482 | 0.534, 0.538, 0.375 | 0.950 | 1.000 |
-| 16 | NovaGen | Pegasus-Nova | 0.458 | 0.458, 0.458, 0.458 | 0.750 | 1.000 |
-| 17 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.236 | 0.250, 0.250, 0.208 | 0.283 | 1.000 |
-| 18 | learned proposer | sample tool | 0.216 | 0.191, 0.224, 0.233 | 0.367 | 1.000 |
+| 15 | trellis-v1 | Strongkeep | 0.500 | 0.542, 0.500, 0.458 | 0.600 | 1.000 |
+| 16 | youishikawa-v7 | youishikawa | 0.482 | 0.534, 0.538, 0.375 | 0.950 | 1.000 |
+| 17 | NovaGen | Pegasus-Nova | 0.458 | 0.458, 0.458, 0.458 | 0.750 | 1.000 |
+| 18 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.236 | 0.250, 0.250, 0.208 | 0.283 | 1.000 |
+| 19 | learned proposer | sample tool | 0.216 | 0.191, 0.224, 0.233 | 0.367 | 1.000 |
 
 won-scene-aware-v1: one flight (evaluation 2, scenario s012) has no counted attempt for a reason on the organizers' side. None of its five attempts was clean, so 59 of the 60 flights count and the validity is below 1.
 
