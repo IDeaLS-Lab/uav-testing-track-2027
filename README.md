@@ -105,8 +105,8 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | 4 | uavgen-b11-max | Lexxxxx | 0.764 | 0.792, 0.833, 0.667 | 0.917 | 1.000 |
 | 4 | strike-odds v1 | Jiachen Li | 0.764 | 0.792, 0.750, 0.750 | 0.933 | 1.000 |
 | 6 | GESAD-Gen submissao-3 | GESAD | 0.722 | 0.667, 0.708, 0.792 | 0.850 | 1.000 |
-| 7 | won-scene-aware-v1 | won team | 0.694 | 0.667, 0.708, 0.708 | 0.817 | 0.983 |
-| 8 | 0xyuan-v1 | 0xyuan | 0.681 | 0.667, 0.708, 0.667 | 0.817 | 1.000 |
+| 7 | 0xyuan-v2 | 0xyuan | 0.708 | 0.708, 0.750, 0.667 | 1.000 | 0.933 |
+| 8 | won-scene-aware-v1 | won team | 0.694 | 0.667, 0.708, 0.708 | 0.817 | 0.983 |
 | 9 | LemonUAV v2 | LemonPotato | 0.667 | 0.667, 0.708, 0.625 | 0.783 | 1.000 |
 | 10 | forest-foresight v2 | Forest-foresight | 0.653 | 0.667, 0.667, 0.625 | 0.900 | 1.000 |
 | 10 | Yakawlang v3 | Sayed Salahuddin Ayubi | 0.653 | 0.583, 0.708, 0.667 | 0.667 | 1.000 |
@@ -123,6 +123,8 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | 22 | learned proposer | sample tool | 0.216 | 0.191, 0.224, 0.233 | 0.367 | 1.000 |
 
 won-scene-aware-v1: one flight (evaluation 2, scenario s012) has no counted attempt for a reason on the organizers' side. None of its five attempts was clean, so 59 of the 60 flights count and the validity is below 1.
+
+0xyuan-v2: four flights (evaluation 1, scenarios s007 and s009; evaluation 2, scenario s007; evaluation 3, scenario s007) have no counted attempt for a reason on the organizers' side. None of their five attempts was clean, so 56 of the 60 flights count and the validity is below 1.
 
 The flight records of every evaluated submission are published at [huggingface.co/datasets/merabro/uav-testing-track-2027-evaluations](https://huggingface.co/datasets/merabro/uav-testing-track-2027-evaluations).
 
