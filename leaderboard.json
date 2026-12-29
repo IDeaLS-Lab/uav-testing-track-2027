@@ -160,6 +160,28 @@
    "place": 6
   },
   {
+   "name": "yuan2",
+   "label": "0xyuan-v2",
+   "team": "0xyuan",
+   "submitted_by": "0xyuan",
+   "runs": [
+    0.7083,
+    0.75,
+    0.6667
+   ],
+   "metrics": {
+    "mech_rate": 0.708,
+    "mechanism": 0.833,
+    "severity": 0.394,
+    "crash": 1.0,
+    "output_div": 0.144,
+    "input_div": 0.508,
+    "validity": 0.933
+   },
+   "flights": 56,
+   "place": 7
+  },
+  {
    "name": "won",
    "label": "won-scene-aware-v1",
    "team": "won team",
@@ -179,28 +201,6 @@
     "validity": 0.983
    },
    "flights": 59,
-   "place": 7
-  },
-  {
-   "name": "yuan",
-   "label": "0xyuan-v1",
-   "team": "0xyuan",
-   "submitted_by": "0xyuan",
-   "runs": [
-    0.6667,
-    0.7083,
-    0.6667
-   ],
-   "metrics": {
-    "mech_rate": 0.681,
-    "mechanism": 0.833,
-    "severity": 0.47,
-    "crash": 0.817,
-    "output_div": 0.198,
-    "input_div": 0.509,
-    "validity": 1.0
-   },
-   "flights": 60,
    "place": 8
   },
   {
