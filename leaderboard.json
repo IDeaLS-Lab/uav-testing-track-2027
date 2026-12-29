@@ -94,6 +94,50 @@
    "place": 3
   },
   {
+   "name": "zhang3",
+   "label": "Coverage Portfolio v4r24d",
+   "team": "Trible_Zhang",
+   "submitted_by": "Trible_Zhang",
+   "runs": [
+    0.7917,
+    0.7917,
+    0.7917
+   ],
+   "metrics": {
+    "mech_rate": 0.792,
+    "mechanism": 0.833,
+    "severity": 0.295,
+    "crash": 0.9,
+    "output_div": 0.133,
+    "input_div": 0.417,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 4
+  },
+  {
+   "name": "yuan3",
+   "label": "0xyuan-v3",
+   "team": "0xyuan",
+   "submitted_by": "0xyuan",
+   "runs": [
+    0.8333,
+    0.7917,
+    0.75
+   ],
+   "metrics": {
+    "mech_rate": 0.792,
+    "mechanism": 0.833,
+    "severity": 0.279,
+    "crash": 1.0,
+    "output_div": 0.132,
+    "input_div": 0.522,
+    "validity": 0.95
+   },
+   "flights": 57,
+   "place": 4
+  },
+  {
    "name": "lexho4",
    "label": "uavgen-b11-max",
    "team": "Lexxxxx",
@@ -113,7 +157,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 4
+   "place": 6
   },
   {
    "name": "strike",
@@ -135,7 +179,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 4
+   "place": 6
   },
   {
    "name": "gesad3",
@@ -157,29 +201,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 6
-  },
-  {
-   "name": "yuan2",
-   "label": "0xyuan-v2",
-   "team": "0xyuan",
-   "submitted_by": "0xyuan",
-   "runs": [
-    0.7083,
-    0.75,
-    0.6667
-   ],
-   "metrics": {
-    "mech_rate": 0.708,
-    "mechanism": 0.833,
-    "severity": 0.394,
-    "crash": 1.0,
-    "output_div": 0.144,
-    "input_div": 0.508,
-    "validity": 0.933
-   },
-   "flights": 56,
-   "place": 7
+   "place": 8
   },
   {
    "name": "won",
@@ -201,7 +223,7 @@
     "validity": 0.983
    },
    "flights": 59,
-   "place": 8
+   "place": 9
   },
   {
    "name": "lemon2",
@@ -223,7 +245,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 9
+   "place": 10
   },
   {
    "name": "forest2",
@@ -245,7 +267,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 10
+   "place": 11
   },
   {
    "name": "yakaw3",
@@ -267,7 +289,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 10
+   "place": 11
   },
   {
    "name": "bedo",
@@ -289,7 +311,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 12
+   "place": 13
   },
   {
    "name": "dipper2",
@@ -308,28 +330,6 @@
     "crash": 0.867,
     "output_div": 0.21,
     "input_div": 0.498,
-    "validity": 1.0
-   },
-   "flights": 60,
-   "place": 13
-  },
-  {
-   "name": "zhang2",
-   "label": "Coverage Portfolio v3",
-   "team": "Trible_Zhang",
-   "submitted_by": "Trible_Zhang",
-   "runs": [
-    0.5833,
-    0.5417,
-    0.625
-   ],
-   "metrics": {
-    "mech_rate": 0.583,
-    "mechanism": 0.833,
-    "severity": 0.31,
-    "crash": 0.75,
-    "output_div": 0.239,
-    "input_div": 0.442,
     "validity": 1.0
    },
    "flights": 60,
