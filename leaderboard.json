@@ -50,6 +50,28 @@
    "place": 1
   },
   {
+   "name": "lee3",
+   "label": "seed-aware-v3",
+   "team": "lee2017-bit",
+   "submitted_by": "lee2017-bit",
+   "runs": [
+    0.8333,
+    0.8333,
+    0.8333
+   ],
+   "metrics": {
+    "mech_rate": 0.833,
+    "mechanism": 0.833,
+    "severity": 0.358,
+    "crash": 1.0,
+    "output_div": 0.115,
+    "input_div": 0.567,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 1
+  },
+  {
    "name": "scenetwin",
    "label": "scene-twin-v2",
    "team": "scene-twin",
@@ -66,28 +88,6 @@
     "crash": 0.983,
     "output_div": 0.124,
     "input_div": 0.509,
-    "validity": 1.0
-   },
-   "flights": 60,
-   "place": 2
-  },
-  {
-   "name": "lee2",
-   "label": "seed-aware-v2",
-   "team": "lee2017-bit",
-   "submitted_by": "lee2017-bit",
-   "runs": [
-    0.7917,
-    0.75,
-    0.7917
-   ],
-   "metrics": {
-    "mech_rate": 0.778,
-    "mechanism": 0.833,
-    "severity": 0.428,
-    "crash": 0.917,
-    "output_div": 0.168,
-    "input_div": 0.542,
     "validity": 1.0
    },
    "flights": 60,
