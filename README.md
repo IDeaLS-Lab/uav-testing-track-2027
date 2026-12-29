@@ -106,11 +106,11 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | 4 | 0xyuan-v3 | 0xyuan | 0.792 | 0.833, 0.792, 0.750 | 1.000 | 0.950 |
 | 6 | uavgen-b11-max | Lexxxxx | 0.764 | 0.792, 0.833, 0.667 | 0.917 | 1.000 |
 | 6 | strike-odds v1 | Jiachen Li | 0.764 | 0.792, 0.750, 0.750 | 0.933 | 1.000 |
-| 8 | GESAD-Gen submissao-3 | GESAD | 0.722 | 0.667, 0.708, 0.792 | 0.850 | 1.000 |
-| 9 | won-scene-aware-v1 | won team | 0.694 | 0.667, 0.708, 0.708 | 0.817 | 0.983 |
-| 10 | LemonUAV v2 | LemonPotato | 0.667 | 0.667, 0.708, 0.625 | 0.783 | 1.000 |
-| 11 | forest-foresight v2 | Forest-foresight | 0.653 | 0.667, 0.667, 0.625 | 0.900 | 1.000 |
-| 11 | Yakawlang v3 | Sayed Salahuddin Ayubi | 0.653 | 0.583, 0.708, 0.667 | 0.667 | 1.000 |
+| 6 | forest-foresight v3 | Forest-foresight | 0.764 | 0.792, 0.792, 0.708 | 0.933 | 1.000 |
+| 9 | GESAD-Gen submissao-3 | GESAD | 0.722 | 0.667, 0.708, 0.792 | 0.850 | 1.000 |
+| 10 | won-scene-aware-v1 | won team | 0.694 | 0.667, 0.708, 0.708 | 0.817 | 0.983 |
+| 11 | LemonUAV v2 | LemonPotato | 0.667 | 0.667, 0.708, 0.625 | 0.783 | 1.000 |
+| 12 | Yakawlang v3 | Sayed Salahuddin Ayubi | 0.653 | 0.583, 0.708, 0.667 | 0.667 | 1.000 |
 | 13 | bedo-v1 | LEE Hyeonmin | 0.639 | 0.667, 0.667, 0.583 | 0.833 | 1.000 |
 | 14 | trapline-v2 | dipper13579 | 0.625 | 0.625, 0.667, 0.583 | 0.867 | 1.000 |
 | 15 | haneul-mech20 | Kim Jingyu | 0.569 | 0.542, 0.542, 0.625 | 0.700 | 1.000 |
