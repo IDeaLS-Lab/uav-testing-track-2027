@@ -100,8 +100,8 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | place | tool | submitted by | mech_rate | three evaluations | crash | validity |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | brahmastra-v1 | brahmastra | 0.833 | 0.833, 0.833, 0.833 | 1.000 | 1.000 |
-| 2 | scene-twin-v2 | scene-twin | 0.806 | 0.833, 0.792, 0.792 | 0.983 | 1.000 |
-| 3 | seed-aware-v2 | lee2017-bit | 0.778 | 0.792, 0.750, 0.792 | 0.917 | 1.000 |
+| 1 | seed-aware-v3 | lee2017-bit | 0.833 | 0.833, 0.833, 0.833 | 1.000 | 1.000 |
+| 3 | scene-twin-v2 | scene-twin | 0.806 | 0.833, 0.792, 0.792 | 0.983 | 1.000 |
 | 4 | uavgen-b11-max | Lexxxxx | 0.764 | 0.792, 0.833, 0.667 | 0.917 | 1.000 |
 | 4 | strike-odds v1 | Jiachen Li | 0.764 | 0.792, 0.750, 0.750 | 0.933 | 1.000 |
 | 6 | GESAD-Gen submissao-3 | GESAD | 0.722 | 0.667, 0.708, 0.792 | 0.850 | 1.000 |
