@@ -102,17 +102,17 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | 1 | brahmastra-v1 | brahmastra | 0.833 | 0.833, 0.833, 0.833 | 1.000 | 1.000 |
 | 1 | seed-aware-v3 | lee2017-bit | 0.833 | 0.833, 0.833, 0.833 | 1.000 | 1.000 |
 | 3 | scene-twin-v2 | scene-twin | 0.806 | 0.833, 0.792, 0.792 | 0.983 | 1.000 |
-| 4 | uavgen-b11-max | Lexxxxx | 0.764 | 0.792, 0.833, 0.667 | 0.917 | 1.000 |
-| 4 | strike-odds v1 | Jiachen Li | 0.764 | 0.792, 0.750, 0.750 | 0.933 | 1.000 |
-| 6 | GESAD-Gen submissao-3 | GESAD | 0.722 | 0.667, 0.708, 0.792 | 0.850 | 1.000 |
-| 7 | 0xyuan-v2 | 0xyuan | 0.708 | 0.708, 0.750, 0.667 | 1.000 | 0.933 |
-| 8 | won-scene-aware-v1 | won team | 0.694 | 0.667, 0.708, 0.708 | 0.817 | 0.983 |
-| 9 | LemonUAV v2 | LemonPotato | 0.667 | 0.667, 0.708, 0.625 | 0.783 | 1.000 |
-| 10 | forest-foresight v2 | Forest-foresight | 0.653 | 0.667, 0.667, 0.625 | 0.900 | 1.000 |
-| 10 | Yakawlang v3 | Sayed Salahuddin Ayubi | 0.653 | 0.583, 0.708, 0.667 | 0.667 | 1.000 |
-| 12 | bedo-v1 | LEE Hyeonmin | 0.639 | 0.667, 0.667, 0.583 | 0.833 | 1.000 |
-| 13 | trapline-v2 | dipper13579 | 0.625 | 0.625, 0.667, 0.583 | 0.867 | 1.000 |
-| 14 | Coverage Portfolio v3 | Trible_Zhang | 0.583 | 0.583, 0.542, 0.625 | 0.750 | 1.000 |
+| 4 | Coverage Portfolio v4r24d | Trible_Zhang | 0.792 | 0.792, 0.792, 0.792 | 0.900 | 1.000 |
+| 4 | 0xyuan-v3 | 0xyuan | 0.792 | 0.833, 0.792, 0.750 | 1.000 | 0.950 |
+| 6 | uavgen-b11-max | Lexxxxx | 0.764 | 0.792, 0.833, 0.667 | 0.917 | 1.000 |
+| 6 | strike-odds v1 | Jiachen Li | 0.764 | 0.792, 0.750, 0.750 | 0.933 | 1.000 |
+| 8 | GESAD-Gen submissao-3 | GESAD | 0.722 | 0.667, 0.708, 0.792 | 0.850 | 1.000 |
+| 9 | won-scene-aware-v1 | won team | 0.694 | 0.667, 0.708, 0.708 | 0.817 | 0.983 |
+| 10 | LemonUAV v2 | LemonPotato | 0.667 | 0.667, 0.708, 0.625 | 0.783 | 1.000 |
+| 11 | forest-foresight v2 | Forest-foresight | 0.653 | 0.667, 0.667, 0.625 | 0.900 | 1.000 |
+| 11 | Yakawlang v3 | Sayed Salahuddin Ayubi | 0.653 | 0.583, 0.708, 0.667 | 0.667 | 1.000 |
+| 13 | bedo-v1 | LEE Hyeonmin | 0.639 | 0.667, 0.667, 0.583 | 0.833 | 1.000 |
+| 14 | trapline-v2 | dipper13579 | 0.625 | 0.625, 0.667, 0.583 | 0.867 | 1.000 |
 | 15 | haneul-mech20 | Kim Jingyu | 0.569 | 0.542, 0.542, 0.625 | 0.700 | 1.000 |
 | 16 | krichi-boundary-v4 | KRICHI | 0.528 | 0.417, 0.542, 0.625 | 0.600 | 1.000 |
 | 17 | alejandro-merino-v3 | Alejandro Merino | 0.514 | 0.458, 0.542, 0.542 | 0.817 | 1.000 |
@@ -124,7 +124,7 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 
 won-scene-aware-v1: one flight (evaluation 2, scenario s012) has no counted attempt for a reason on the organizers' side. None of its five attempts was clean, so 59 of the 60 flights count and the validity is below 1.
 
-0xyuan-v2: four flights (evaluation 1, scenarios s007 and s009; evaluation 2, scenario s007; evaluation 3, scenario s007) have no counted attempt for a reason on the organizers' side. None of their five attempts was clean, so 56 of the 60 flights count and the validity is below 1.
+0xyuan-v3: three flights (scenario s014 in each of the three evaluations) have no counted attempt for a reason on the organizers' side. None of their five attempts was clean, so 57 of the 60 flights count and the validity is below 1.
 
 The flight records of every evaluated submission are published at [huggingface.co/datasets/merabro/uav-testing-track-2027-evaluations](https://huggingface.co/datasets/merabro/uav-testing-track-2027-evaluations).
 
