@@ -102,12 +102,12 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | 1 | brahmastra-v1 | brahmastra | 0.833 | 0.833, 0.833, 0.833 | 1.000 | 1.000 |
 | 1 | seed-aware-v3 | lee2017-bit | 0.833 | 0.833, 0.833, 0.833 | 1.000 | 1.000 |
 | 3 | Zero-Shot v1 | Zero Shot | 0.819 | 0.833, 0.833, 0.792 | 0.967 | 1.000 |
-| 4 | scene-twin-v2 | scene-twin | 0.806 | 0.833, 0.792, 0.792 | 0.983 | 1.000 |
-| 5 | Coverage Portfolio v4r24d | Trible_Zhang | 0.792 | 0.792, 0.792, 0.792 | 0.900 | 1.000 |
-| 5 | 0xyuan-v3 | 0xyuan | 0.792 | 0.833, 0.792, 0.750 | 1.000 | 0.950 |
-| 7 | uavgen-b11-max | Lexxxxx | 0.764 | 0.792, 0.833, 0.667 | 0.917 | 1.000 |
-| 7 | strike-odds v1 | Jiachen Li | 0.764 | 0.792, 0.750, 0.750 | 0.933 | 1.000 |
-| 7 | forest-foresight v3 | Forest-foresight | 0.764 | 0.792, 0.792, 0.708 | 0.933 | 1.000 |
+| 3 | forest-foresight v4 | Forest-foresight | 0.819 | 0.792, 0.833, 0.833 | 1.000 | 1.000 |
+| 5 | scene-twin-v2 | scene-twin | 0.806 | 0.833, 0.792, 0.792 | 0.983 | 1.000 |
+| 6 | Coverage Portfolio v4r24d | Trible_Zhang | 0.792 | 0.792, 0.792, 0.792 | 0.900 | 1.000 |
+| 6 | 0xyuan-v3 | 0xyuan | 0.792 | 0.833, 0.792, 0.750 | 1.000 | 0.950 |
+| 8 | uavgen-b11-max | Lexxxxx | 0.764 | 0.792, 0.833, 0.667 | 0.917 | 1.000 |
+| 8 | strike-odds v1 | Jiachen Li | 0.764 | 0.792, 0.750, 0.750 | 0.933 | 1.000 |
 | 10 | GESAD-Gen submissao-3 | GESAD | 0.722 | 0.667, 0.708, 0.792 | 0.850 | 1.000 |
 | 11 | won-scene-aware-v1 | won team | 0.694 | 0.667, 0.708, 0.708 | 0.817 | 0.983 |
 | 12 | LemonUAV v2 | LemonPotato | 0.667 | 0.667, 0.708, 0.625 | 0.783 | 1.000 |
