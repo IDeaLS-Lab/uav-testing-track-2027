@@ -101,8 +101,8 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | brahmastra-v1 | brahmastra | 0.833 | 0.833, 0.833, 0.833 | 1.000 | 1.000 |
 | 1 | seed-aware-v3 | lee2017-bit | 0.833 | 0.833, 0.833, 0.833 | 1.000 | 1.000 |
-| 3 | Zero-Shot v1 | Zero Shot | 0.819 | 0.833, 0.833, 0.792 | 0.967 | 1.000 |
-| 3 | forest-foresight v4 | Forest-foresight | 0.819 | 0.792, 0.833, 0.833 | 1.000 | 1.000 |
+| 1 | Zero-Shot v2 | Zero Shot | 0.833 | 0.833, 0.833, 0.833 | 1.000 | 1.000 |
+| 4 | forest-foresight v4 | Forest-foresight | 0.819 | 0.792, 0.833, 0.833 | 1.000 | 1.000 |
 | 5 | scene-twin-v2 | scene-twin | 0.806 | 0.833, 0.792, 0.792 | 0.983 | 1.000 |
 | 6 | Coverage Portfolio v4r24d | Trible_Zhang | 0.792 | 0.792, 0.792, 0.792 | 0.900 | 1.000 |
 | 6 | 0xyuan-v3 | 0xyuan | 0.792 | 0.833, 0.792, 0.750 | 1.000 | 0.950 |
