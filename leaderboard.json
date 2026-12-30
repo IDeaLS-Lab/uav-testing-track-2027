@@ -94,6 +94,28 @@
    "place": 3
   },
   {
+   "name": "forest4",
+   "label": "forest-foresight v4",
+   "team": "Forest-foresight",
+   "submitted_by": "Forest-foresight",
+   "runs": [
+    0.7917,
+    0.8333,
+    0.8333
+   ],
+   "metrics": {
+    "mech_rate": 0.819,
+    "mechanism": 0.833,
+    "severity": 0.412,
+    "crash": 1.0,
+    "output_div": 0.143,
+    "input_div": 0.469,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 3
+  },
+  {
    "name": "scenetwin",
    "label": "scene-twin-v2",
    "team": "scene-twin",
@@ -113,7 +135,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 4
+   "place": 5
   },
   {
    "name": "zhang3",
@@ -135,7 +157,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 5
+   "place": 6
   },
   {
    "name": "yuan3",
@@ -157,7 +179,7 @@
     "validity": 0.95
    },
    "flights": 57,
-   "place": 5
+   "place": 6
   },
   {
    "name": "lexho4",
@@ -179,7 +201,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 7
+   "place": 8
   },
   {
    "name": "strike",
@@ -201,29 +223,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 7
-  },
-  {
-   "name": "forest3",
-   "label": "forest-foresight v3",
-   "team": "Forest-foresight",
-   "submitted_by": "Forest-foresight",
-   "runs": [
-    0.7917,
-    0.7917,
-    0.7083
-   ],
-   "metrics": {
-    "mech_rate": 0.764,
-    "mechanism": 0.833,
-    "severity": 0.439,
-    "crash": 0.933,
-    "output_div": 0.124,
-    "input_div": 0.467,
-    "validity": 1.0
-   },
-   "flights": 60,
-   "place": 7
+   "place": 8
   },
   {
    "name": "gesad3",
