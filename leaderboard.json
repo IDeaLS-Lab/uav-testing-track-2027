@@ -22,7 +22,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 22,
+   "place": 24,
    "submitted_by": "Sample tool"
   }
  ],
@@ -72,6 +72,28 @@
    "place": 1
   },
   {
+   "name": "zero1",
+   "label": "Zero-Shot v1",
+   "team": "Zero Shot",
+   "submitted_by": "Zero Shot",
+   "runs": [
+    0.8333,
+    0.8333,
+    0.7917
+   ],
+   "metrics": {
+    "mech_rate": 0.819,
+    "mechanism": 0.833,
+    "severity": 0.365,
+    "crash": 0.967,
+    "output_div": 0.114,
+    "input_div": 0.456,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 3
+  },
+  {
    "name": "scenetwin",
    "label": "scene-twin-v2",
    "team": "scene-twin",
@@ -91,7 +113,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 3
+   "place": 4
   },
   {
    "name": "zhang3",
@@ -113,7 +135,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 4
+   "place": 5
   },
   {
    "name": "yuan3",
@@ -135,7 +157,7 @@
     "validity": 0.95
    },
    "flights": 57,
-   "place": 4
+   "place": 5
   },
   {
    "name": "lexho4",
@@ -157,7 +179,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 6
+   "place": 7
   },
   {
    "name": "strike",
@@ -179,7 +201,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 6
+   "place": 7
   },
   {
    "name": "forest3",
@@ -201,7 +223,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 6
+   "place": 7
   },
   {
    "name": "gesad3",
@@ -223,7 +245,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 9
+   "place": 10
   },
   {
    "name": "won",
@@ -245,7 +267,7 @@
     "validity": 0.983
    },
    "flights": 59,
-   "place": 10
+   "place": 11
   },
   {
    "name": "lemon2",
@@ -267,7 +289,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 11
+   "place": 12
   },
   {
    "name": "yakaw3",
@@ -289,7 +311,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 12
+   "place": 13
   },
   {
    "name": "bedo",
@@ -311,7 +333,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 13
+   "place": 14
   },
   {
    "name": "dipper2",
@@ -333,7 +355,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 14
+   "place": 15
   },
   {
    "name": "kim2",
@@ -355,7 +377,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 15
+   "place": 16
   },
   {
    "name": "krichi4",
@@ -377,7 +399,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 16
+   "place": 17
   },
   {
    "name": "alejandro3",
@@ -399,7 +421,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 17
+   "place": 18
   },
   {
    "name": "trellis",
@@ -421,7 +443,29 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 18
+   "place": 19
+  },
+  {
+   "name": "thu1",
+   "label": "thu-aero-probe",
+   "team": "Junhao Chen",
+   "submitted_by": "Junhao Chen",
+   "runs": [
+    0.5,
+    0.4583,
+    0.5417
+   ],
+   "metrics": {
+    "mech_rate": 0.5,
+    "mechanism": 0.833,
+    "severity": 0.56,
+    "crash": 0.683,
+    "output_div": 0.224,
+    "input_div": 0.607,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 19
   },
   {
    "name": "isamu",
@@ -443,7 +487,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 19
+   "place": 21
   },
   {
    "name": "nova",
@@ -465,7 +509,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 20
+   "place": 22
   },
   {
    "name": "kavi",
@@ -487,7 +531,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 21
+   "place": 23
   }
  ],
  "tie_note": "Entries and sample tools are ranked together by failure breadth, highest first. Entries with equal breadth share a place."
