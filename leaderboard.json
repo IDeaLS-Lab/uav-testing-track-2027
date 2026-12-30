@@ -72,26 +72,26 @@
    "place": 1
   },
   {
-   "name": "zero1",
-   "label": "Zero-Shot v1",
+   "name": "zero2",
+   "label": "Zero-Shot v2",
    "team": "Zero Shot",
    "submitted_by": "Zero Shot",
    "runs": [
     0.8333,
     0.8333,
-    0.7917
+    0.8333
    ],
    "metrics": {
-    "mech_rate": 0.819,
+    "mech_rate": 0.833,
     "mechanism": 0.833,
-    "severity": 0.365,
-    "crash": 0.967,
-    "output_div": 0.114,
-    "input_div": 0.456,
+    "severity": 0.313,
+    "crash": 1.0,
+    "output_div": 0.078,
+    "input_div": 0.439,
     "validity": 1.0
    },
    "flights": 60,
-   "place": 3
+   "place": 1
   },
   {
    "name": "forest4",
@@ -113,7 +113,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 3
+   "place": 4
   },
   {
    "name": "scenetwin",
