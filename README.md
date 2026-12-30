@@ -101,26 +101,28 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | brahmastra-v1 | brahmastra | 0.833 | 0.833, 0.833, 0.833 | 1.000 | 1.000 |
 | 1 | seed-aware-v3 | lee2017-bit | 0.833 | 0.833, 0.833, 0.833 | 1.000 | 1.000 |
-| 3 | scene-twin-v2 | scene-twin | 0.806 | 0.833, 0.792, 0.792 | 0.983 | 1.000 |
-| 4 | Coverage Portfolio v4r24d | Trible_Zhang | 0.792 | 0.792, 0.792, 0.792 | 0.900 | 1.000 |
-| 4 | 0xyuan-v3 | 0xyuan | 0.792 | 0.833, 0.792, 0.750 | 1.000 | 0.950 |
-| 6 | uavgen-b11-max | Lexxxxx | 0.764 | 0.792, 0.833, 0.667 | 0.917 | 1.000 |
-| 6 | strike-odds v1 | Jiachen Li | 0.764 | 0.792, 0.750, 0.750 | 0.933 | 1.000 |
-| 6 | forest-foresight v3 | Forest-foresight | 0.764 | 0.792, 0.792, 0.708 | 0.933 | 1.000 |
-| 9 | GESAD-Gen submissao-3 | GESAD | 0.722 | 0.667, 0.708, 0.792 | 0.850 | 1.000 |
-| 10 | won-scene-aware-v1 | won team | 0.694 | 0.667, 0.708, 0.708 | 0.817 | 0.983 |
-| 11 | LemonUAV v2 | LemonPotato | 0.667 | 0.667, 0.708, 0.625 | 0.783 | 1.000 |
-| 12 | Yakawlang v3 | Sayed Salahuddin Ayubi | 0.653 | 0.583, 0.708, 0.667 | 0.667 | 1.000 |
-| 13 | bedo-v1 | LEE Hyeonmin | 0.639 | 0.667, 0.667, 0.583 | 0.833 | 1.000 |
-| 14 | trapline-v2 | dipper13579 | 0.625 | 0.625, 0.667, 0.583 | 0.867 | 1.000 |
-| 15 | haneul-mech20 | Kim Jingyu | 0.569 | 0.542, 0.542, 0.625 | 0.700 | 1.000 |
-| 16 | krichi-boundary-v4 | KRICHI | 0.528 | 0.417, 0.542, 0.625 | 0.600 | 1.000 |
-| 17 | alejandro-merino-v3 | Alejandro Merino | 0.514 | 0.458, 0.542, 0.542 | 0.817 | 1.000 |
-| 18 | trellis-v1 | Strongkeep | 0.500 | 0.542, 0.500, 0.458 | 0.600 | 1.000 |
-| 19 | youishikawa-v7 | youishikawa | 0.482 | 0.534, 0.538, 0.375 | 0.950 | 1.000 |
-| 20 | NovaGen | Pegasus-Nova | 0.458 | 0.458, 0.458, 0.458 | 0.750 | 1.000 |
-| 21 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.236 | 0.250, 0.250, 0.208 | 0.283 | 1.000 |
-| 22 | learned proposer | sample tool | 0.216 | 0.191, 0.224, 0.233 | 0.367 | 1.000 |
+| 3 | Zero-Shot v1 | Zero Shot | 0.819 | 0.833, 0.833, 0.792 | 0.967 | 1.000 |
+| 4 | scene-twin-v2 | scene-twin | 0.806 | 0.833, 0.792, 0.792 | 0.983 | 1.000 |
+| 5 | Coverage Portfolio v4r24d | Trible_Zhang | 0.792 | 0.792, 0.792, 0.792 | 0.900 | 1.000 |
+| 5 | 0xyuan-v3 | 0xyuan | 0.792 | 0.833, 0.792, 0.750 | 1.000 | 0.950 |
+| 7 | uavgen-b11-max | Lexxxxx | 0.764 | 0.792, 0.833, 0.667 | 0.917 | 1.000 |
+| 7 | strike-odds v1 | Jiachen Li | 0.764 | 0.792, 0.750, 0.750 | 0.933 | 1.000 |
+| 7 | forest-foresight v3 | Forest-foresight | 0.764 | 0.792, 0.792, 0.708 | 0.933 | 1.000 |
+| 10 | GESAD-Gen submissao-3 | GESAD | 0.722 | 0.667, 0.708, 0.792 | 0.850 | 1.000 |
+| 11 | won-scene-aware-v1 | won team | 0.694 | 0.667, 0.708, 0.708 | 0.817 | 0.983 |
+| 12 | LemonUAV v2 | LemonPotato | 0.667 | 0.667, 0.708, 0.625 | 0.783 | 1.000 |
+| 13 | Yakawlang v3 | Sayed Salahuddin Ayubi | 0.653 | 0.583, 0.708, 0.667 | 0.667 | 1.000 |
+| 14 | bedo-v1 | LEE Hyeonmin | 0.639 | 0.667, 0.667, 0.583 | 0.833 | 1.000 |
+| 15 | trapline-v2 | dipper13579 | 0.625 | 0.625, 0.667, 0.583 | 0.867 | 1.000 |
+| 16 | haneul-mech20 | Kim Jingyu | 0.569 | 0.542, 0.542, 0.625 | 0.700 | 1.000 |
+| 17 | krichi-boundary-v4 | KRICHI | 0.528 | 0.417, 0.542, 0.625 | 0.600 | 1.000 |
+| 18 | alejandro-merino-v3 | Alejandro Merino | 0.514 | 0.458, 0.542, 0.542 | 0.817 | 1.000 |
+| 19 | trellis-v1 | Strongkeep | 0.500 | 0.542, 0.500, 0.458 | 0.600 | 1.000 |
+| 19 | thu-aero-probe | Junhao Chen | 0.500 | 0.500, 0.458, 0.542 | 0.683 | 1.000 |
+| 21 | youishikawa-v7 | youishikawa | 0.482 | 0.534, 0.538, 0.375 | 0.950 | 1.000 |
+| 22 | NovaGen | Pegasus-Nova | 0.458 | 0.458, 0.458, 0.458 | 0.750 | 1.000 |
+| 23 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.236 | 0.250, 0.250, 0.208 | 0.283 | 1.000 |
+| 24 | learned proposer | sample tool | 0.216 | 0.191, 0.224, 0.233 | 0.367 | 1.000 |
 
 won-scene-aware-v1: one flight (evaluation 2, scenario s012) has no counted attempt for a reason on the organizers' side. None of its five attempts was clean, so 59 of the 60 flights count and the validity is below 1.
 
