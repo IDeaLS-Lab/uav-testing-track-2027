@@ -103,14 +103,14 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | 1 | seed-aware-v3 | lee2017-bit | 0.833 | 0.833, 0.833, 0.833 | 1.000 | 1.000 |
 | 1 | Zero-Shot v2 | Zero Shot | 0.833 | 0.833, 0.833, 0.833 | 1.000 | 1.000 |
 | 4 | forest-foresight v4 | Forest-foresight | 0.819 | 0.792, 0.833, 0.833 | 1.000 | 1.000 |
-| 5 | scene-twin-v2 | scene-twin | 0.806 | 0.833, 0.792, 0.792 | 0.983 | 1.000 |
-| 6 | Coverage Portfolio v4r24d | Trible_Zhang | 0.792 | 0.792, 0.792, 0.792 | 0.900 | 1.000 |
-| 6 | 0xyuan-v3 | 0xyuan | 0.792 | 0.833, 0.792, 0.750 | 1.000 | 0.950 |
-| 6 | forest_physicist-hunt-v1 | forest_physicist | 0.792 | 0.750, 0.833, 0.792 | 0.933 | 1.000 |
-| 9 | uavgen-b11-max | Lexxxxx | 0.764 | 0.792, 0.833, 0.667 | 0.917 | 1.000 |
-| 9 | strike-odds v1 | Jiachen Li | 0.764 | 0.792, 0.750, 0.750 | 0.933 | 1.000 |
-| 11 | GESAD-Gen submissao-3 | GESAD | 0.722 | 0.667, 0.708, 0.792 | 0.850 | 1.000 |
-| 12 | won-scene-aware-v1 | won team | 0.694 | 0.667, 0.708, 0.708 | 0.817 | 0.983 |
+| 4 | won-scene-aware-v3 | won team | 0.819 | 0.792, 0.833, 0.833 | 0.950 | 1.000 |
+| 6 | scene-twin-v2 | scene-twin | 0.806 | 0.833, 0.792, 0.792 | 0.983 | 1.000 |
+| 7 | Coverage Portfolio v4r24d | Trible_Zhang | 0.792 | 0.792, 0.792, 0.792 | 0.900 | 1.000 |
+| 7 | 0xyuan-v3 | 0xyuan | 0.792 | 0.833, 0.792, 0.750 | 1.000 | 0.950 |
+| 7 | forest_physicist-hunt-v1 | forest_physicist | 0.792 | 0.750, 0.833, 0.792 | 0.933 | 1.000 |
+| 10 | uavgen-b11-max | Lexxxxx | 0.764 | 0.792, 0.833, 0.667 | 0.917 | 1.000 |
+| 10 | strike-odds v1 | Jiachen Li | 0.764 | 0.792, 0.750, 0.750 | 0.933 | 1.000 |
+| 12 | GESAD-Gen submissao-3 | GESAD | 0.722 | 0.667, 0.708, 0.792 | 0.850 | 1.000 |
 | 13 | LemonUAV v2 | LemonPotato | 0.667 | 0.667, 0.708, 0.625 | 0.783 | 1.000 |
 | 14 | Yakawlang v3 | Sayed Salahuddin Ayubi | 0.653 | 0.583, 0.708, 0.667 | 0.667 | 1.000 |
 | 15 | bedo-v1 | LEE Hyeonmin | 0.639 | 0.667, 0.667, 0.583 | 0.833 | 1.000 |
@@ -124,8 +124,6 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | 23 | NovaGen | Pegasus-Nova | 0.458 | 0.458, 0.458, 0.458 | 0.750 | 1.000 |
 | 24 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.236 | 0.250, 0.250, 0.208 | 0.283 | 1.000 |
 | 25 | learned proposer | sample tool | 0.216 | 0.191, 0.224, 0.233 | 0.367 | 1.000 |
-
-won-scene-aware-v1: one flight (evaluation 2, scenario s012) has no counted attempt for a reason on the organizers' side. None of its five attempts was clean, so 59 of the 60 flights count and the validity is below 1.
 
 0xyuan-v3: three flights (scenario s014 in each of the three evaluations) have no counted attempt for a reason on the organizers' side. None of their five attempts was clean, so 57 of the 60 flights count and the validity is below 1.
 
