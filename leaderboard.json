@@ -116,6 +116,28 @@
    "place": 4
   },
   {
+   "name": "won3",
+   "label": "won-scene-aware-v3",
+   "team": "won team",
+   "submitted_by": "won team",
+   "runs": [
+    0.7917,
+    0.8333,
+    0.8333
+   ],
+   "metrics": {
+    "mech_rate": 0.819,
+    "mechanism": 0.833,
+    "severity": 0.564,
+    "crash": 0.95,
+    "output_div": 0.167,
+    "input_div": 0.53,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 4
+  },
+  {
    "name": "scenetwin",
    "label": "scene-twin-v2",
    "team": "scene-twin",
@@ -135,7 +157,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 5
+   "place": 6
   },
   {
    "name": "zhang3",
@@ -157,7 +179,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 6
+   "place": 7
   },
   {
    "name": "yuan3",
@@ -179,7 +201,7 @@
     "validity": 0.95
    },
    "flights": 57,
-   "place": 6
+   "place": 7
   },
   {
    "name": "hunt1",
@@ -201,7 +223,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 6
+   "place": 7
   },
   {
    "name": "lexho4",
@@ -223,7 +245,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 9
+   "place": 10
   },
   {
    "name": "strike",
@@ -245,7 +267,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 9
+   "place": 10
   },
   {
    "name": "gesad3",
@@ -267,28 +289,6 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 11
-  },
-  {
-   "name": "won",
-   "label": "won-scene-aware-v1",
-   "team": "won team",
-   "submitted_by": "won team",
-   "runs": [
-    0.6667,
-    0.7083,
-    0.7083
-   ],
-   "metrics": {
-    "mech_rate": 0.694,
-    "mechanism": 0.833,
-    "severity": 0.551,
-    "crash": 0.817,
-    "output_div": 0.184,
-    "input_div": 0.514,
-    "validity": 0.983
-   },
-   "flights": 59,
    "place": 12
   },
   {
