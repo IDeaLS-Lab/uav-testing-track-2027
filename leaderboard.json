@@ -292,6 +292,28 @@
    "place": 12
   },
   {
+   "name": "kim4",
+   "label": "haneul-mech20 v4",
+   "team": "Kim Jingyu",
+   "submitted_by": "Kim Jingyu",
+   "runs": [
+    0.75,
+    0.7083,
+    0.5833
+   ],
+   "metrics": {
+    "mech_rate": 0.681,
+    "mechanism": 0.833,
+    "severity": 0.536,
+    "crash": 0.817,
+    "output_div": 0.174,
+    "input_div": 0.45,
+    "validity": 1.0
+   },
+   "flights": 60,
+   "place": 13
+  },
+  {
    "name": "lemon2",
    "label": "LemonUAV v2",
    "team": "LemonPotato",
@@ -311,7 +333,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 13
+   "place": 14
   },
   {
    "name": "yakaw3",
@@ -333,7 +355,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 14
+   "place": 15
   },
   {
    "name": "bedo",
@@ -355,7 +377,7 @@
     "validity": 1.0
    },
    "flights": 60,
-   "place": 15
+   "place": 16
   },
   {
    "name": "dipper2",
@@ -374,28 +396,6 @@
     "crash": 0.867,
     "output_div": 0.21,
     "input_div": 0.498,
-    "validity": 1.0
-   },
-   "flights": 60,
-   "place": 16
-  },
-  {
-   "name": "kim2",
-   "label": "haneul-mech20",
-   "team": "Kim Jingyu",
-   "submitted_by": "Kim Jingyu",
-   "runs": [
-    0.5417,
-    0.5417,
-    0.625
-   ],
-   "metrics": {
-    "mech_rate": 0.569,
-    "mechanism": 0.833,
-    "severity": 0.454,
-    "crash": 0.7,
-    "output_div": 0.228,
-    "input_div": 0.483,
     "validity": 1.0
    },
    "flights": 60,
