@@ -1,1 +1,180 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMw0KIiIiRGV0ZXJtaW5pc3RpYyBDYW5vcHlTdHJpa2UyNyBzdWJtaXNzaW9uIGdlbmVyYXRvci4iIiINCg0KZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucw0KDQppbXBvcnQgYXJncGFyc2UNCmltcG9ydCBqc29uDQppbXBvcnQgb3MNCmltcG9ydCBzeXMNCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aA0KZnJvbSB0eXBpbmcgaW1wb3J0IEFueQ0KDQpmcm9tIHBoeXNpY3NfcG9ydGZvbGlvIGltcG9ydCBjaGVja19zY2VuYXJpb19zdHJpY3QsIGdlbmVyYXRlX3BvcnRmb2xpbw0KDQoNClNVQk1JU1NJT05fTkFNRSA9ICJDYW5vcHlTdHJpa2UyNyINCkRFRkFVTFRfT1VUUFVUID0gIi9vdXQvc3VibWlzc2lvbi5qc29uIg0KUFJJT1JTX1BBVEggPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkud2l0aF9uYW1lKCJjYWxpYnJhdGVkX3ByaW9ycy5qc29uIikNCg0KDQpkZWYgcGFyc2VfYXJncyhhcmd2OiBsaXN0W3N0cl0gfCBOb25lID0gTm9uZSkgLT4gYXJncGFyc2UuTmFtZXNwYWNlOg0KICAgICIiIlBhcnNlIGNvbW1hbmQtbGluZSBhcmd1bWVudHMsIGdpdmluZyBDTEkgdmFsdWVzIHByZWNlZGVuY2Ugb3ZlciBlbnZpcm9ubWVudC4iIiINCiAgICBwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcigNCiAgICAgICAgZGVzY3JpcHRpb249IkdlbmVyYXRlIGEgZGV0ZXJtaW5pc3RpYyBDYW5vcHlTdHJpa2UyNyBzdWJtaXNzaW9uLiIsDQogICAgICAgIGFsbG93X2FiYnJldj1GYWxzZSwNCiAgICApDQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgNCiAgICAgICAgIi0tc2VlZCIsDQogICAgICAgIHR5cGU9aW50LA0KICAgICAgICBkZWZhdWx0PW9zLmVudmlyb24uZ2V0KCJGMTFfU0VFRCIsICIwIiksDQogICAgICAgIGhlbHA9IkdlbmVyYXRpb24gc2VlZCAoZGVmYXVsdDogRjExX1NFRUQgb3IgMCkuIiwNCiAgICApDQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgNCiAgICAgICAgIi0tbiIsDQogICAgICAgIHR5cGU9aW50LA0KICAgICAgICBkZWZhdWx0PW9zLmVudmlyb24uZ2V0KCJGMTFfTiIsICIyMCIpLA0KICAgICAgICBoZWxwPSJOdW1iZXIgb2Ygc2NlbmFyaW9zIChkZWZhdWx0OiBGMTFfTiBvciAyMCkuIiwNCiAgICApDQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgNCiAgICAgICAgIi0tb3V0IiwNCiAgICAgICAgdHlwZT1QYXRoLA0KICAgICAgICBkZWZhdWx0PVBhdGgoREVGQVVMVF9PVVRQVVQpLA0KICAgICAgICBoZWxwPWYiT3V0cHV0IEpTT04gZmlsZSAoZGVmYXVsdDoge0RFRkFVTFRfT1VUUFVUfSkuIiwNCiAgICApDQoNCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoYXJndikNCg0KICAgIGlmIGFyZ3MubiA8PSAwOg0KICAgICAgICBwYXJzZXIuZXJyb3IoIi0tbiBtdXN0IGJlIGEgcG9zaXRpdmUgaW50ZWdlciIpDQoNCiAgICByZXR1cm4gYXJncw0KDQoNCkZMSUdIVF9LRVlTID0gew0KICAgICJpZCIsICJzZWVkIiwgImRlbnNpdHkiLCAiYXJlYSIsICJjb3JyaWRvciIsICJlZ29fbWF4X3ZlbCIsICJ3aW5kIiwgImFsdCIsDQogICAgInZveGVsIiwgInBhdHJvbCIsICJvYnN0YWNsZSIsDQp9DQoNCg0KZGVmIGNhbm9uaWNhbF9yZWNpcGUoc2NlbmFyaW86IGRpY3Rbc3RyLCBBbnldKSAtPiBzdHI6DQogICAgIiIiUHJvZHVjZSB0aGUgb2ZmaWNpYWwgdmFsaWRhdG9yJ3Mgc2VlZGxlc3MgY2Fub25pY2FsIHJlY2lwZSBpZGVudGl0eS4iIiINCiAgICBvYnMgPSBzY2VuYXJpb1sib2JzdGFjbGUiXQ0KICAgIGNhbm9uID0ge2s6IHYgZm9yIGssIHYgaW4gc2NlbmFyaW8uaXRlbXMoKSBpZiBrIGluIEZMSUdIVF9LRVlTIGFuZCBrIG5vdCBpbiAoImlkIiwgInNlZWQiKX0NCiAgICBjYW5vblsib2JzdGFjbGUiXSA9IGRpY3Qob2JzLCB4eT1zb3J0ZWQoW2xpc3QobWFwKGZsb2F0LCBxKSkgZm9yIHEgaW4gb2JzWyJ4eSJdXSkpDQogICAgcmV0dXJuIGpzb24uZHVtcHMoDQogICAgICAgIGNhbm9uLA0KICAgICAgICBlbnN1cmVfYXNjaWk9VHJ1ZSwNCiAgICAgICAgYWxsb3dfbmFuPUZhbHNlLA0KICAgICAgICBzb3J0X2tleXM9VHJ1ZSwNCiAgICAgICAgc2VwYXJhdG9ycz0oIiwiLCAiOiIpLA0KICAgICkNCg0KDQpkZWYgdmVyaWZ5X3NjZW5hcmlvcygNCiAgICBzY2VuYXJpb3M6IGxpc3RbZGljdFtzdHIsIEFueV1dLA0KICAgIGV4cGVjdGVkX2NvdW50OiBpbnQsDQopIC0+IE5vbmU6DQogICAgIiIiUmVqZWN0IGludmFsaWQgc2NlbmFyaW9zLCBkdXBsaWNhdGUgSURzLCBhbmQgZHVwbGljYXRlIHNlZWRsZXNzIHJlY2lwZXMuIiIiDQogICAgaWYgbGVuKHNjZW5hcmlvcykgIT0gZXhwZWN0ZWRfY291bnQ6DQogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoDQogICAgICAgICAgICBmIkV4cGVjdGVkIHtleHBlY3RlZF9jb3VudH0gc2NlbmFyaW9zLCByZWNlaXZlZCB7bGVuKHNjZW5hcmlvcyl9Ig0KICAgICAgICApDQoNCiAgICBzZWVuX2lkczogc2V0W3N0ciB8IGludF0gPSBzZXQoKQ0KICAgIHNlZW5fcmVjaXBlczogc2V0W3N0cl0gPSBzZXQoKQ0KDQogICAgZm9yIGluZGV4LCBzY2VuYXJpbyBpbiBlbnVtZXJhdGUoc2NlbmFyaW9zKToNCiAgICAgICAgaWYgbm90IGlzaW5zdGFuY2Uoc2NlbmFyaW8sIGRpY3QpOg0KICAgICAgICAgICAgcmFpc2UgVHlwZUVycm9yKGYiU2NlbmFyaW8ge2luZGV4fSBtdXN0IGJlIGEgSlNPTiBvYmplY3QiKQ0KDQogICAgICAgIHNjZW5hcmlvX2lkID0gc2NlbmFyaW8uZ2V0KCJpZCIpDQoNCiAgICAgICAgaWYgKA0KICAgICAgICAgICAgaXNpbnN0YW5jZShzY2VuYXJpb19pZCwgYm9vbCkNCiAgICAgICAgICAgIG9yIG5vdCBpc2luc3RhbmNlKHNjZW5hcmlvX2lkLCBzdHIpDQogICAgICAgICAgICBvciBub3Qgc2NlbmFyaW9faWQuc3RyaXAoKQ0KICAgICAgICApOg0KICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihmIlNjZW5hcmlvIHtpbmRleH0gaGFzIGEgbWlzc2luZyBvciBpbnZhbGlkIElEIikNCg0KICAgICAgICBpZiBzY2VuYXJpb19pZCBpbiBzZWVuX2lkczoNCiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiJEdXBsaWNhdGUgc2NlbmFyaW8gSUQge3NjZW5hcmlvX2lkIXJ9IikNCg0KICAgICAgICByZXN1bHQgPSBjaGVja19zY2VuYXJpb19zdHJpY3Qoc2NlbmFyaW8pDQoNCiAgICAgICAgaWYgaXNpbnN0YW5jZShyZXN1bHQsIHR1cGxlKSBhbmQgbGVuKHJlc3VsdCkgPT0gMjoNCiAgICAgICAgICAgIHZhbGlkLCBkZXRhaWxzID0gcmVzdWx0DQogICAgICAgIGVsc2U6DQogICAgICAgICAgICB2YWxpZCwgZGV0YWlscyA9IHJlc3VsdCwgTm9uZQ0KDQogICAgICAgIGlmIHZhbGlkIGlzIG5vdCBUcnVlOg0KICAgICAgICAgICAgbWVzc2FnZSA9IGYiU3RyaWN0IHZlcmlmaWNhdGlvbiBmYWlsZWQgZm9yIHNjZW5hcmlvIHtzY2VuYXJpb19pZCFyfSINCiAgICAgICAgICAgIGlmIGRldGFpbHMgaXMgbm90IE5vbmU6DQogICAgICAgICAgICAgICAgbWVzc2FnZSArPSBmIjoge2RldGFpbHN9Ig0KICAgICAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihtZXNzYWdlKQ0KDQogICAgICAgIHJlY2lwZV9rZXkgPSBjYW5vbmljYWxfcmVjaXBlKHNjZW5hcmlvKQ0KICAgICAgICBpZiByZWNpcGVfa2V5IGluIHNlZW5fcmVjaXBlczoNCiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiJEdXBsaWNhdGUgc2VlZGxlc3MgcmVjaXBlIGluIHNjZW5hcmlvIHtzY2VuYXJpb19pZCFyfSIpDQoNCiAgICAgICAgc2Vlbl9pZHMuYWRkKHNjZW5hcmlvX2lkKQ0KICAgICAgICBzZWVuX3JlY2lwZXMuYWRkKHJlY2lwZV9rZXkpDQoNCg0KZGVmIG1haW4oYXJndjogbGlzdFtzdHJdIHwgTm9uZSA9IE5vbmUpIC0+IGludDoNCiAgICAiIiJHZW5lcmF0ZSwgdmVyaWZ5LCBhbmQgc2VyaWFsaXplIHRoZSBjb21wbGV0ZSBzdWJtaXNzaW9uLiIiIg0KICAgIGFyZ3MgPSBwYXJzZV9hcmdzKGFyZ3YpDQoNCiAgICBpZiBub3QgUFJJT1JTX1BBVEguaXNfZmlsZSgpOg0KICAgICAgICByYWlzZSBGaWxlTm90Rm91bmRFcnJvcihmIk1pc3NpbmcgY2FsaWJyYXRlZCBwcmlvcnM6IHtQUklPUlNfUEFUSH0iKQ0KDQogICAgc2NlbmFyaW9zID0gbGlzdCgNCiAgICAgICAgZ2VuZXJhdGVfcG9ydGZvbGlvKA0KICAgICAgICAgICAgc2VlZD1hcmdzLnNlZWQsDQogICAgICAgICAgICBuPWFyZ3MubiwNCiAgICAgICAgICAgIHByaW9yc19wYXRoPXN0cihQUklPUlNfUEFUSCksDQogICAgICAgICkNCiAgICApDQoNCiAgICB2ZXJpZnlfc2NlbmFyaW9zKHNjZW5hcmlvcywgYXJncy5uKQ0KDQogICAgc3VibWlzc2lvbiA9IHsNCiAgICAgICAgInN1Ym1pc3Npb24iOiBTVUJNSVNTSU9OX05BTUUsDQogICAgICAgICJzY2VuYXJpb3MiOiBzY2VuYXJpb3MsDQogICAgfQ0KDQogICAgIyBWYWxpZGF0ZSBzZXJpYWxpemF0aW9uIGJlZm9yZSBvcGVuaW5nIG9yIHRydW5jYXRpbmcgdGhlIGRlc3RpbmF0aW9uLg0KICAgIGpzb24uZHVtcHMoDQogICAgICAgIHN1Ym1pc3Npb24sDQogICAgICAgIGVuc3VyZV9hc2NpaT1UcnVlLA0KICAgICAgICBhbGxvd19uYW49RmFsc2UsDQogICAgICAgIGluZGVudD0xLA0KICAgICAgICBzb3J0X2tleXM9VHJ1ZSwNCiAgICApDQoNCiAgICBvdXRwdXRfcGF0aDogUGF0aCA9IGFyZ3Mub3V0DQogICAgb3V0cHV0X3BhdGgucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkNCg0KICAgIHdpdGggb3V0cHV0X3BhdGgub3BlbigidyIsIGVuY29kaW5nPSJ1dGYtOCIsIG5ld2xpbmU9IlxuIikgYXMgc3RyZWFtOg0KICAgICAgICBqc29uLmR1bXAoDQogICAgICAgICAgICBzdWJtaXNzaW9uLA0KICAgICAgICAgICAgc3RyZWFtLA0KICAgICAgICAgICAgZW5zdXJlX2FzY2lpPVRydWUsDQogICAgICAgICAgICBhbGxvd19uYW49RmFsc2UsDQogICAgICAgICAgICBpbmRlbnQ9MSwNCiAgICAgICAgICAgIHNvcnRfa2V5cz1UcnVlLA0KICAgICAgICApDQogICAgICAgIHN0cmVhbS53cml0ZSgiXG4iKQ0KDQogICAgcmV0dXJuIDANCg0KDQppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOg0KICAgIHRyeToNCiAgICAgICAgc3lzLmV4aXQobWFpbigpKQ0KICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZXhjOg0KICAgICAgICBwcmludCgNCiAgICAgICAgICAgIGYie1NVQk1JU1NJT05fTkFNRX06IHt0eXBlKGV4YykuX19uYW1lX199OiB7ZXhjfSIsDQogICAgICAgICAgICBmaWxlPXN5cy5zdGRlcnIsDQogICAgICAgICkNCiAgICAgICAgc3lzLmV4aXQoMSkNCg==
+#!/usr/bin/env python3
+"""Deterministic CanopyStrike27 submission generator."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sys
+from pathlib import Path
+from typing import Any
+
+from physics_portfolio import check_scenario_strict, generate_portfolio
+
+
+SUBMISSION_NAME = "CanopyStrike27"
+DEFAULT_OUTPUT = "/out/submission.json"
+PRIORS_PATH = Path(__file__).resolve().with_name("calibrated_priors.json")
+
+
+def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
+    """Parse command-line arguments, giving CLI values precedence over environment."""
+    parser = argparse.ArgumentParser(
+        description="Generate a deterministic CanopyStrike27 submission.",
+        allow_abbrev=False,
+    )
+    parser.add_argument(
+        "--seed",
+        type=int,
+        default=os.environ.get("F11_SEED", "0"),
+        help="Generation seed (default: F11_SEED or 0).",
+    )
+    parser.add_argument(
+        "--n",
+        type=int,
+        default=os.environ.get("F11_N", "20"),
+        help="Number of scenarios (default: F11_N or 20).",
+    )
+    parser.add_argument(
+        "--out",
+        type=Path,
+        default=Path(DEFAULT_OUTPUT),
+        help=f"Output JSON file (default: {DEFAULT_OUTPUT}).",
+    )
+
+    args = parser.parse_args(argv)
+
+    if args.n <= 0:
+        parser.error("--n must be a positive integer")
+
+    return args
+
+
+FLIGHT_KEYS = {
+    "id", "seed", "density", "area", "corridor", "ego_max_vel", "wind", "alt",
+    "voxel", "patrol", "obstacle",
+}
+
+
+def canonical_recipe(scenario: dict[str, Any]) -> str:
+    """Produce the official validator's seedless canonical recipe identity."""
+    obs = scenario["obstacle"]
+    canon = {k: v for k, v in scenario.items() if k in FLIGHT_KEYS and k not in ("id", "seed")}
+    canon["obstacle"] = dict(obs, xy=sorted([list(map(float, q)) for q in obs["xy"]]))
+    return json.dumps(
+        canon,
+        ensure_ascii=True,
+        allow_nan=False,
+        sort_keys=True,
+        separators=(",", ":"),
+    )
+
+
+def verify_scenarios(
+    scenarios: list[dict[str, Any]],
+    expected_count: int,
+) -> None:
+    """Reject invalid scenarios, duplicate IDs, and duplicate seedless recipes."""
+    if len(scenarios) != expected_count:
+        raise ValueError(
+            f"Expected {expected_count} scenarios, received {len(scenarios)}"
+        )
+
+    seen_ids: set[str | int] = set()
+    seen_recipes: set[str] = set()
+
+    for index, scenario in enumerate(scenarios):
+        if not isinstance(scenario, dict):
+            raise TypeError(f"Scenario {index} must be a JSON object")
+
+        scenario_id = scenario.get("id")
+
+        if (
+            isinstance(scenario_id, bool)
+            or not isinstance(scenario_id, str)
+            or not scenario_id.strip()
+        ):
+            raise ValueError(f"Scenario {index} has a missing or invalid ID")
+
+        if scenario_id in seen_ids:
+            raise ValueError(f"Duplicate scenario ID {scenario_id!r}")
+
+        result = check_scenario_strict(scenario)
+
+        if isinstance(result, tuple) and len(result) == 2:
+            valid, details = result
+        else:
+            valid, details = result, None
+
+        if valid is not True:
+            message = f"Strict verification failed for scenario {scenario_id!r}"
+            if details is not None:
+                message += f": {details}"
+            raise ValueError(message)
+
+        recipe_key = canonical_recipe(scenario)
+        if recipe_key in seen_recipes:
+            raise ValueError(f"Duplicate seedless recipe in scenario {scenario_id!r}")
+
+        seen_ids.add(scenario_id)
+        seen_recipes.add(recipe_key)
+
+
+def main(argv: list[str] | None = None) -> int:
+    """Generate, verify, and serialize the complete submission."""
+    args = parse_args(argv)
+
+    if not PRIORS_PATH.is_file():
+        raise FileNotFoundError(f"Missing calibrated priors: {PRIORS_PATH}")
+
+    scenarios = list(
+        generate_portfolio(
+            seed=args.seed,
+            n=args.n,
+            priors_path=str(PRIORS_PATH),
+        )
+    )
+
+    verify_scenarios(scenarios, args.n)
+
+    submission = {
+        "submission": SUBMISSION_NAME,
+        "scenarios": scenarios,
+    }
+
+    # Validate serialization before opening or truncating the destination.
+    json.dumps(
+        submission,
+        ensure_ascii=True,
+        allow_nan=False,
+        indent=1,
+        sort_keys=True,
+    )
+
+    output_path: Path = args.out
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+
+    with output_path.open("w", encoding="utf-8", newline="\n") as stream:
+        json.dump(
+            submission,
+            stream,
+            ensure_ascii=True,
+            allow_nan=False,
+            indent=1,
+            sort_keys=True,
+        )
+        stream.write("\n")
+
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except Exception as exc:
+        print(
+            f"{SUBMISSION_NAME}: {type(exc).__name__}: {exc}",
+            file=sys.stderr,
+        )
+        sys.exit(1)

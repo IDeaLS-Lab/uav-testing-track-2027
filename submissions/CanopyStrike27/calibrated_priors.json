@@ -1,1 +1,81 @@
-ew0KICAiY29fc3RyaWtlX2NvdXBsaW5nIjogew0KICAgICJwb2xlX2xlZ19kdWFsX3JhdGlvIjogMC4yNzI3LA0KICAgICJwb2xlX3R1cm5fZHVhbF9yYXRpbyI6IDAuMTY2NywNCiAgICAidHJlZV9sZWdfZHVhbF9yYXRpbyI6IDAuNjQsDQogICAgInRyZWVfdHVybl9kdWFsX3JhdGlvIjogMC40NDQ0DQogIH0sDQogICJjb3JwdXNfc3VtbWFyeSI6IHsNCiAgICAiZXZhbF92YWxpZF9mbGlnaHRzIjogMzQwMiwNCiAgICAicmVhY2hhYmxlX21lY2hhbmlzbXNfb2JzZXJ2ZWQiOiAxMCwNCiAgICAidG90YWxfdmFsaWRfZmxpZ2h0cyI6IDM3MzEsDQogICAgInRyYWluX3ZhbGlkX2ZsaWdodHMiOiAzMjksDQogICAgInVub2JzZXJ2ZWRfbWVjaGFuaXNtcyI6IFsNCiAgICAgICJ0ZXJyYWluL3JvdG9yL2xlZyIsDQogICAgICAidGVycmFpbi9yb3Rvci90dXJuIg0KICAgIF0NCiAgfSwNCiAgImVtcGlyaWNhbF9yZWdpbWVzIjogew0KICAgICJsb3dfYWx0X3RlcnJhaW5fY29hcnNlX3ZveGVsIjogew0KICAgICAgImNyYXNoZXMiOiAxMDMsDQogICAgICAibiI6IDExMCwNCiAgICAgICJyYXRlIjogMC45MzY0DQogICAgfSwNCiAgICAibG93X2FsdF90ZXJyYWluX2Zhc3QiOiB7DQogICAgICAiY3Jhc2hlcyI6IDU2NSwNCiAgICAgICJuIjogNjY1LA0KICAgICAgInJhdGUiOiAwLjg0OTYNCiAgICB9LA0KICAgICJsb3dfYWx0X3RlcnJhaW5fd2luZF9wcm9iZSI6IHsNCiAgICAgICJjcmFzaGVzIjogMTI5LA0KICAgICAgIm4iOiAxNjIsDQogICAgICAicmF0ZSI6IDAuNzk2Mw0KICAgIH0sDQogICAgInRoaW5fcG9sZV9mYXN0X3RpZ2h0Ijogew0KICAgICAgImNyYXNoZXMiOiA0NTgsDQogICAgICAibiI6IDUyMSwNCiAgICAgICJyYXRlIjogMC44NzkxDQogICAgfSwNCiAgICAidGhpbl9wb2xlX2Zhc3Rfd2lkZSI6IHsNCiAgICAgICJjcmFzaGVzIjogNDI4LA0KICAgICAgIm4iOiA1MDIsDQogICAgICAicmF0ZSI6IDAuODUyNg0KICAgIH0sDQogICAgInRpZ2h0X2Nhbm9weV90cmVlIjogew0KICAgICAgImNyYXNoZXMiOiAyNzUsDQogICAgICAibiI6IDI4NywNCiAgICAgICJyYXRlIjogMC45NTgyDQogICAgfSwNCiAgICAid2lkZV9ib3VuZGFyeV90cmVlIjogew0KICAgICAgImNyYXNoZXMiOiAyOTIsDQogICAgICAibiI6IDM5OCwNCiAgICAgICJyYXRlIjogMC43MzM3DQogICAgfQ0KICB9LA0KICAicGh5c2ljc19jb25zdGFudHMiOiB7DQogICAgImJhbmRfY3V0X20iOiA0LjUsDQogICAgIm52YmxveF9ncm91bmRfZmlsdGVyX20iOiAwLjM1LA0KICAgICJwb2xlX3R1cm5fY2FwdHVyZV93aW5kb3dfbSI6IFsNCiAgICAgIDMuMDQsDQogICAgICAzLjIyDQogICAgXSwNCiAgICAicG9sZV93cF9leGNsdXNpb25fbSI6IDMuMCwNCiAgICAic2F0X3JhdGUiOiAwLjEsDQogICAgInN3ZXB0X3JhZGl1c19tIjogMC40NDQsDQogICAgInR1cm5fcGhhc2VfcmFkaXVzX20iOiAzLjAsDQogICAgInZveGVsX2JsaW5kX3JhdGlvX21pbiI6IDUuMA0KICB9LA0KICAic2NoZW1hX3ZlcnNpb24iOiAiY2Fub3B5c3RyaWtlMjctcHJpb3JzLXYxIiwNCiAgInRyYWluX2NlbGxfY291bnRzIjogew0KICAgICJwb2xlL2JvZHkvbGVnIjogMTcsDQogICAgInBvbGUvYm9keS90dXJuIjogNSwNCiAgICAicG9sZS9yb3Rvci9sZWciOiAzOSwNCiAgICAicG9sZS9yb3Rvci90dXJuIjogMjMsDQogICAgInRlcnJhaW4vYm9keS9sZWciOiA2LA0KICAgICJ0ZXJyYWluL2JvZHkvdHVybiI6IDE0LA0KICAgICJ0cmVlL2JvZHkvbGVnIjogMTcsDQogICAgInRyZWUvYm9keS90dXJuIjogMTUsDQogICAgInRyZWUvcm90b3IvbGVnIjogMjQsDQogICAgInRyZWUvcm90b3IvdHVybiI6IDI0DQogIH0NCn0=
+{
+  "co_strike_coupling": {
+    "pole_leg_dual_ratio": 0.2727,
+    "pole_turn_dual_ratio": 0.1667,
+    "tree_leg_dual_ratio": 0.64,
+    "tree_turn_dual_ratio": 0.4444
+  },
+  "corpus_summary": {
+    "eval_valid_flights": 3402,
+    "reachable_mechanisms_observed": 10,
+    "total_valid_flights": 3731,
+    "train_valid_flights": 329,
+    "unobserved_mechanisms": [
+      "terrain/rotor/leg",
+      "terrain/rotor/turn"
+    ]
+  },
+  "empirical_regimes": {
+    "low_alt_terrain_coarse_voxel": {
+      "crashes": 103,
+      "n": 110,
+      "rate": 0.9364
+    },
+    "low_alt_terrain_fast": {
+      "crashes": 565,
+      "n": 665,
+      "rate": 0.8496
+    },
+    "low_alt_terrain_wind_probe": {
+      "crashes": 129,
+      "n": 162,
+      "rate": 0.7963
+    },
+    "thin_pole_fast_tight": {
+      "crashes": 458,
+      "n": 521,
+      "rate": 0.8791
+    },
+    "thin_pole_fast_wide": {
+      "crashes": 428,
+      "n": 502,
+      "rate": 0.8526
+    },
+    "tight_canopy_tree": {
+      "crashes": 275,
+      "n": 287,
+      "rate": 0.9582
+    },
+    "wide_boundary_tree": {
+      "crashes": 292,
+      "n": 398,
+      "rate": 0.7337
+    }
+  },
+  "physics_constants": {
+    "band_cut_m": 4.5,
+    "nvblox_ground_filter_m": 0.35,
+    "pole_turn_capture_window_m": [
+      3.04,
+      3.22
+    ],
+    "pole_wp_exclusion_m": 3.0,
+    "sat_rate": 0.1,
+    "swept_radius_m": 0.444,
+    "turn_phase_radius_m": 3.0,
+    "voxel_blind_ratio_min": 5.0
+  },
+  "schema_version": "canopystrike27-priors-v1",
+  "train_cell_counts": {
+    "pole/body/leg": 17,
+    "pole/body/turn": 5,
+    "pole/rotor/leg": 39,
+    "pole/rotor/turn": 23,
+    "terrain/body/leg": 6,
+    "terrain/body/turn": 14,
+    "tree/body/leg": 17,
+    "tree/body/turn": 15,
+    "tree/rotor/leg": 24,
+    "tree/rotor/turn": 24
+  }
+}
