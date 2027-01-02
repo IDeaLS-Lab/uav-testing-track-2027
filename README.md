@@ -104,26 +104,27 @@ Submissions are ranked together with one sample tool, the learned proposer, eval
 | 1 | Zero-Shot v2 | Zero Shot | 0.833 | 0.833, 0.833, 0.833 | 1.000 | 1.000 |
 | 4 | forest-foresight v4 | Forest-foresight | 0.819 | 0.792, 0.833, 0.833 | 1.000 | 1.000 |
 | 4 | won-scene-aware-v3 | won team | 0.819 | 0.792, 0.833, 0.833 | 0.950 | 1.000 |
-| 6 | scene-twin-v2 | scene-twin | 0.806 | 0.833, 0.792, 0.792 | 0.983 | 1.000 |
-| 7 | Coverage Portfolio v4r24d | Trible_Zhang | 0.792 | 0.792, 0.792, 0.792 | 0.900 | 1.000 |
-| 7 | 0xyuan-v3 | 0xyuan | 0.792 | 0.833, 0.792, 0.750 | 1.000 | 0.950 |
-| 7 | forest_physicist-hunt-v1 | forest_physicist | 0.792 | 0.750, 0.833, 0.792 | 0.933 | 1.000 |
-| 10 | uavgen-b11-max | Lexxxxx | 0.764 | 0.792, 0.833, 0.667 | 0.917 | 1.000 |
-| 10 | strike-odds v1 | Jiachen Li | 0.764 | 0.792, 0.750, 0.750 | 0.933 | 1.000 |
-| 12 | GESAD-Gen submissao-3 | GESAD | 0.722 | 0.667, 0.708, 0.792 | 0.850 | 1.000 |
-| 13 | haneul-mech20 v4 | Kim Jingyu | 0.681 | 0.750, 0.708, 0.583 | 0.817 | 1.000 |
-| 14 | LemonUAV v2 | LemonPotato | 0.667 | 0.667, 0.708, 0.625 | 0.783 | 1.000 |
-| 15 | Yakawlang v3 | Sayed Salahuddin Ayubi | 0.653 | 0.583, 0.708, 0.667 | 0.667 | 1.000 |
-| 16 | bedo-v1 | LEE Hyeonmin | 0.639 | 0.667, 0.667, 0.583 | 0.833 | 1.000 |
-| 17 | trapline-v2 | dipper13579 | 0.625 | 0.625, 0.667, 0.583 | 0.867 | 1.000 |
-| 18 | krichi-boundary-v4 | KRICHI | 0.528 | 0.417, 0.542, 0.625 | 0.600 | 1.000 |
-| 19 | alejandro-merino-v3 | Alejandro Merino | 0.514 | 0.458, 0.542, 0.542 | 0.817 | 1.000 |
-| 20 | trellis-v1 | Strongkeep | 0.500 | 0.542, 0.500, 0.458 | 0.600 | 1.000 |
-| 20 | thu-aero-probe | Junhao Chen | 0.500 | 0.500, 0.458, 0.542 | 0.683 | 1.000 |
-| 22 | youishikawa-v7 | youishikawa | 0.482 | 0.534, 0.538, 0.375 | 0.950 | 1.000 |
-| 23 | NovaGen | Pegasus-Nova | 0.458 | 0.458, 0.458, 0.458 | 0.750 | 1.000 |
-| 24 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.236 | 0.250, 0.250, 0.208 | 0.283 | 1.000 |
-| 25 | learned proposer | sample tool | 0.216 | 0.191, 0.224, 0.233 | 0.367 | 1.000 |
+| 4 | plus886-v16 | +886 | 0.819 | 0.792, 0.833, 0.833 | 0.983 | 1.000 |
+| 4 | scene-twin-v7 | scene-twin | 0.819 | 0.833, 0.792, 0.833 | 1.000 | 1.000 |
+| 8 | Coverage Portfolio v4r24d | Trible_Zhang | 0.792 | 0.792, 0.792, 0.792 | 0.900 | 1.000 |
+| 8 | 0xyuan-v3 | 0xyuan | 0.792 | 0.833, 0.792, 0.750 | 1.000 | 0.950 |
+| 8 | forest_physicist-hunt-v1 | forest_physicist | 0.792 | 0.750, 0.833, 0.792 | 0.933 | 1.000 |
+| 11 | uavgen-b11-max | Lexxxxx | 0.764 | 0.792, 0.833, 0.667 | 0.917 | 1.000 |
+| 11 | strike-odds v1 | Jiachen Li | 0.764 | 0.792, 0.750, 0.750 | 0.933 | 1.000 |
+| 13 | GESAD-Gen submissao-3 | GESAD | 0.722 | 0.667, 0.708, 0.792 | 0.850 | 1.000 |
+| 14 | haneul-mech20 v4 | Kim Jingyu | 0.681 | 0.750, 0.708, 0.583 | 0.817 | 1.000 |
+| 15 | LemonUAV v2 | LemonPotato | 0.667 | 0.667, 0.708, 0.625 | 0.783 | 1.000 |
+| 16 | Yakawlang v3 | Sayed Salahuddin Ayubi | 0.653 | 0.583, 0.708, 0.667 | 0.667 | 1.000 |
+| 17 | bedo-v1 | LEE Hyeonmin | 0.639 | 0.667, 0.667, 0.583 | 0.833 | 1.000 |
+| 18 | trapline-v2 | dipper13579 | 0.625 | 0.625, 0.667, 0.583 | 0.867 | 1.000 |
+| 19 | krichi-boundary-v4 | KRICHI | 0.528 | 0.417, 0.542, 0.625 | 0.600 | 1.000 |
+| 20 | alejandro-merino-v3 | Alejandro Merino | 0.514 | 0.458, 0.542, 0.542 | 0.817 | 1.000 |
+| 21 | trellis-v1 | Strongkeep | 0.500 | 0.542, 0.500, 0.458 | 0.600 | 1.000 |
+| 21 | thu-aero-probe | Junhao Chen | 0.500 | 0.500, 0.458, 0.542 | 0.683 | 1.000 |
+| 23 | youishikawa-v7 | youishikawa | 0.482 | 0.534, 0.538, 0.375 | 0.950 | 1.000 |
+| 24 | NovaGen | Pegasus-Nova | 0.458 | 0.458, 0.458, 0.458 | 0.750 | 1.000 |
+| 25 | mechanism-portfolio-v0 | Kavinda Rathnayaka | 0.236 | 0.250, 0.250, 0.208 | 0.283 | 1.000 |
+| 26 | learned proposer | sample tool | 0.216 | 0.191, 0.224, 0.233 | 0.367 | 1.000 |
 
 0xyuan-v3: three flights (scenario s014 in each of the three evaluations) have no counted attempt for a reason on the organizers' side. None of their five attempts was clean, so 57 of the 60 flights count and the validity is below 1.
 
